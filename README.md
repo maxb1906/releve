@@ -127,7 +127,7 @@ La table `internal/eol/data.json` est **embarquée au build** à partir d'endofl
 ```bash
 go test ./...                                   # tous les tests (Linux ou Windows)
 wails build -platform windows/amd64 -tags webkit2_41
-scripts/build.sh 1.0.0                          # tests + exe amd64 et arm64 + sommes SHA-256 dans dist/
+scripts/build.sh 1.0.0                          # tests + zips amd64/arm64 + SHA256SUMS dans dist/
 EOL=1 scripts/build.sh 1.0.0                    # idem, en régénérant la table des fins de vie
 cd frontend && npm run dev                      # aperçu navigateur avec jeu de démonstration
 #   http://localhost:5173/#demo=compare  (ou inventory, alerts, fleet)
@@ -159,7 +159,7 @@ Dépendances Go directes : `golang.org/x/sys`, `go-ole`, `klauspost/compress` et
 
 ## Limites connues (v1)
 
-- **Validation sous Windows** : le code Windows compile pour amd64 et arm64 et sa logique est couverte par des tests, mais il doit encore être validé sur les VM de recette (Windows 10/11, Server 2019/2022).
+- **Validation sous Windows** : testé avec succès sur un poste Windows ; la recette complète sur Windows 10/11 et Server 2019/2022 reste à faire.
 - winget : la base `installed.db` (SQLite) n'est pas lue. Les logiciels installés par winget apparaissent via leurs entrées Uninstall, sans la provenance.
 - AppX : lecture du registre et des manifestes plutôt que WinRT `PackageManager`. Sans droits admin, seuls les paquets de l'utilisateur courant sont visibles.
 - Ruches `NTUSER.DAT` hors ligne (autres profils non connectés) : prévu en v2.

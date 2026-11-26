@@ -12,11 +12,13 @@ if [[ "${EOL:-0}" == "1" ]]; then
 fi
 
 go test ./...
-mkdir -p dist
-wails build -platform windows/amd64 -tags webkit2_41 -trimpath -ldflags "$LDFLAGS" -clean
-mv build/bin/releve.exe "dist/releve-${VERSION}-windows-amd64.exe"
-wails build -platform windows/arm64 -tags webkit2_41 -trimpath -ldflags "$LDFLAGS" -s
-mv build/bin/releve.exe "dist/releve-${VERSION}-windows-arm64.exe"
-( cd dist && sha256sum releve-"${VERSION}"-windows-*.exe > "releve-${VERSION}.sha256" )
+rm -rf dist && mkdir -p dist
+for ARCH in amd64 arm64; do
+  wails build -platform "windows/${ARCH}" -tags webkit2_41 -trimpath -ldflags "$LDFLAGS"
+  D="dist/releve_${VERSION}_windows_${ARCH}"
+  mkdir -p "$D" && mv build/bin/releve.exe "$D/" && cp README.md "$D/"
+  python3 -c "import sys,zipfile; d=sys.argv[1]; z=zipfile.ZipFile(d+'.zip','w',zipfile.ZIP_DEFLATED); [z.write(d+'/'+f,f) for f in ('releve.exe','README.md')]; z.close()" "$D"
+done
+( cd dist && sha256sum releve_"${VERSION}"_windows_*.zip > SHA256SUMS )
 ls -la dist
 echo "Pensez à signer les binaires (signtool sign /fd sha256 /tr <horodatage> ...) avant diffusion."
