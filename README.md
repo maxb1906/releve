@@ -165,3 +165,7 @@ Dépendances Go directes : `golang.org/x/sys`, `go-ole`, `klauspost/compress` et
 - Ruches `NTUSER.DAT` hors ligne (autres profils non connectés) : prévu en v2.
 - Le chiffrement est propre à Relevé, en attendant le module de Scellé.
 - Le binaire n'est pas signé : signez-le (Authenticode) avant diffusion pour limiter les faux positifs antivirus.
+
+## Licence
+
+[GPL-3.0](LICENSE).
