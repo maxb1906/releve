@@ -87,3 +87,30 @@ func FixNTPath(p, systemRoot string) string {
 	}
 	return p
 }
+
+// ParseWinHTTPSettings décode la valeur binaire WinHttpSettings.
+func ParseWinHTTPSettings(b []byte) (proxy, bypass string, direct bool) {
+	if len(b) < 12 {
+		return "", "", true
+	}
+	le := func(o int) int {
+		if o+4 > len(b) {
+			return 0
+		}
+		return int(uint32(b[o]) | uint32(b[o+1])<<8 | uint32(b[o+2])<<16 | uint32(b[o+3])<<24)
+	}
+	flags := le(8)
+	off := 12
+	n := le(off)
+	off += 4
+	if n > 0 && off+n <= len(b) {
+		proxy = string(b[off : off+n])
+	}
+	off += n
+	n = le(off)
+	off += 4
+	if n > 0 && off+n <= len(b) {
+		bypass = string(b[off : off+n])
+	}
+	return proxy, bypass, flags&2 == 0 && proxy == ""
+}
