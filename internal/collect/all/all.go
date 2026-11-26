@@ -12,6 +12,7 @@ import (
 	"releve/internal/collect/runtimes"
 	"releve/internal/collect/services"
 	"releve/internal/collect/software"
+	"releve/internal/focus"
 )
 
 // Collectors renvoie tous les collecteurs disponibles.
@@ -26,6 +27,7 @@ func Collectors() []collect.Collector {
 	out = append(out, drivers.Collectors()...)
 	out = append(out, firewall.Collectors()...)
 	out = append(out, services.Collectors()...)
+	out = append(out, focus.Collector{})
 	return out
 }
 
