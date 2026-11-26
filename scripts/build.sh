@@ -16,8 +16,8 @@ rm -rf dist && mkdir -p dist
 for ARCH in amd64 arm64; do
   wails build -platform "windows/${ARCH}" -tags webkit2_41 -trimpath -ldflags "$LDFLAGS"
   D="dist/releve_${VERSION}_windows_${ARCH}"
-  mkdir -p "$D" && mv build/bin/releve.exe "$D/" && cp README.md "$D/"
-  python3 -c "import sys,zipfile; d=sys.argv[1]; z=zipfile.ZipFile(d+'.zip','w',zipfile.ZIP_DEFLATED); [z.write(d+'/'+f,f) for f in ('releve.exe','README.md')]; z.close()" "$D"
+  mkdir -p "$D" && mv build/bin/releve.exe "$D/" && cp README.md LICENSE "$D/"
+  python3 -c "import sys,zipfile; d=sys.argv[1]; z=zipfile.ZipFile(d+'.zip','w',zipfile.ZIP_DEFLATED); [z.write(d+'/'+f,f) for f in ('releve.exe','README.md','LICENSE')]; z.close()" "$D"
 done
 ( cd dist && sha256sum releve_"${VERSION}"_windows_*.zip > SHA256SUMS )
 ls -la dist
