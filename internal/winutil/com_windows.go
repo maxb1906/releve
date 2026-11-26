@@ -93,6 +93,10 @@ func WMIQuery(ctx context.Context, namespace, wql string, props []string) ([]map
 			return nil
 		})
 	})
+	if ctx.Err() != nil {
+		// Le thread COM peut encore écrire dans rows : on ne le lit pas.
+		return nil, ctx.Err()
+	}
 	return rows, err
 }
 

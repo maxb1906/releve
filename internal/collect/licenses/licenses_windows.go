@@ -134,7 +134,7 @@ func (Collector) Collect(ctx context.Context, opts *collect.Options) ([]collect.
 	if k, err := winutil.Open(winutil.HKLM, `SOFTWARE\Microsoft\Office\ClickToRun\Configuration`, winutil.View64); err == nil {
 		add("office-c2r", "Microsoft 365 / Office Click-to-Run", k.String("VersionToReport"), []string{"c2r"}, map[string]string{
 			"products": k.String("ProductReleaseIds"), "platform": k.String("Platform"),
-			"channel": c2rChannel(firstNonEmpty(k.String("UpdateChannel"), k.String("CDNBaseUrl"))),
+			"channel":           c2rChannel(firstNonEmpty(k.String("UpdateChannel"), k.String("CDNBaseUrl"))),
 			"shared_activation": k.String("SharedComputerLicensing"),
 		})
 		k.Close()
