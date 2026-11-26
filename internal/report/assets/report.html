@@ -1,0 +1,79 @@
+{{define "head"}}<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{.Title}}</title><style>{{.CSS}}</style></head><body>{{end}}
+
+{{define "foot"}}<footer>Généré par Relevé {{.ToolVersion}} le {{.Generated}} · lecture seule, sans réseau · table des fins de vie du {{.EOLDate}}{{if not .ShowKeys}} · clés de licence masquées{{end}}</footer>
+<script>{{.JS}}</script></body></html>{{end}}
+
+{{define "host"}}<span class="muted">{{.Host.OSName}} {{.Host.OSDisplayVersion}} (build {{.Host.OSBuild}}) · {{.Host.Arch}}{{if .Host.Domain}} · {{.Host.Domain}}{{end}}{{if .Host.Model}} · {{.Host.Manufacturer}} {{.Host.Model}}{{end}}</span>{{end}}
+
+{{define "inventory"}}{{template "head" .}}
+<header><h1>Relevé — {{.Snap.Name}}</h1>{{template "host" .Snap}}<br>
+<span class="muted">Relevé du {{fmtTime .Snap.CreatedAt}}{{if .Snap.Degraded}} · <b class="warn">mode dégradé (sans droits administrateur)</b>{{end}}</span></header>
+<main>
+<div class="cards">{{range .Cats}}<div class="card"><b>{{.Count}}</b><span>{{.Label}}</span></div>{{end}}
+<div class="card"><b class="bad">{{index .AlertCount "critical"}}</b><span>alertes critiques</span></div>
+<div class="card"><b class="warn">{{index .AlertCount "warning"}}</b><span>avertissements</span></div></div>
+<nav><a href="#alertes">Alertes</a>{{range .Cats}}<a href="#{{.ID}}">{{.Label}}</a>{{end}}<a href="#collecte">Collecte</a></nav>
+<h2 id="alertes">Alertes</h2>
+{{if .Alerts}}<table><tr><th>Gravité</th><th>Alerte</th><th>Détail</th></tr>
+{{range .Alerts}}<tr><td><span class="badge {{.Severity}}">{{sev .Severity}}</span></td><td>{{.Title}}</td><td class="muted">{{.Detail}}</td></tr>{{end}}</table>
+{{else}}<p class="muted">Aucune alerte.</p>{{end}}
+<div class="toolbar"><input id="q" type="search" placeholder="Rechercher dans l'inventaire…"></div>
+{{range .Cats}}<h2 id="{{.ID}}">{{.Label}} <span class="muted">({{.Count}})</span></h2>
+<table><tr><th>Nom</th><th>Version / valeur</th><th>Type</th><th>Éditeur</th><th>Arch.</th><th>Détails</th></tr>
+{{range .Entities}}<tr data-s="{{search .}}"><td>{{.Name}}</td><td class="v">{{.Version}}</td><td>{{.Kind}}</td><td>{{.Publisher}}</td><td>{{.Arch}}</td>
+<td>{{if .Attrs}}<details><summary>{{len .Attrs}} attribut(s)</summary><ul class="fields">{{range $k, $v := .Attrs}}<li><span class="f">{{$k}}</span> = {{$v}}</li>{{end}}</ul></details>{{end}}</td></tr>{{end}}
+</table>{{end}}
+<h2 id="collecte">Collecte</h2>
+<table><tr><th>Collecteur</th><th>Statut</th><th>Entités</th><th>Durée</th><th>Erreur</th></tr>
+{{range .Snap.Collectors}}<tr><td>{{.Name}}</td><td>{{.Status}}</td><td>{{.Entities}}</td><td>{{.DurationMs}} ms</td><td class="muted">{{.Error}}</td></tr>{{end}}</table>
+{{if .Snap.Warnings}}<details><summary>{{len .Snap.Warnings}} avertissement(s) de collecte</summary><ul>{{range .Snap.Warnings}}<li><b>{{.Collector}}</b> — {{.Message}}</li>{{end}}</ul></details>{{end}}
+</main>{{template "foot" .}}{{end}}
+
+{{define "diff"}}{{template "head" .}}
+<header><h1>Comparaison — {{.Diff.A.Name}} ↔ {{.Diff.B.Name}}</h1>
+<span class="muted"><b>A</b> : {{.Diff.A.Name}}, relevé du {{fmtTime .Diff.A.CreatedAt}} · {{.Diff.A.Host.OSName}} {{.Diff.A.Host.OSDisplayVersion}}</span><br>
+<span class="muted"><b>B</b> : {{.Diff.B.Name}}, relevé du {{fmtTime .Diff.B.CreatedAt}} · {{.Diff.B.Host.OSName}} {{.Diff.B.Host.OSDisplayVersion}}</span></header>
+<main>
+<div class="cards"><div class="card"><b>{{.Total}}</b><span>écarts</span></div>
+<div class="card"><b class="bad">{{.Counts.removed}}</b><span>absents de B</span></div>
+<div class="card"><b class="ok">{{.Counts.added}}</b><span>en plus sur B</span></div>
+<div class="card"><b class="warn">{{.Counts.modified}}</b><span>modifiés</span></div>
+<div class="card"><b>{{.Diff.Ignored}}</b><span>ignorés (bruit)</span></div></div>
+{{range .Diff.Warnings}}<p class="warn">⚠ {{.}}</p>{{end}}
+<table><tr><th>Catégorie</th><th>Absents de B</th><th>En plus sur B</th><th>Modifiés</th><th>Identiques</th></tr>
+{{range .StatRows}}<tr><td>{{.Label}}</td><td>{{.S.Removed}}</td><td>{{.S.Added}}</td><td>{{.S.Modified}}</td><td class="muted">{{.S.Same}}</td></tr>{{end}}</table>
+<div class="toolbar"><input id="q" type="search" placeholder="Filtrer les écarts…">
+<label><input type="checkbox" data-type="removed" checked> absents de B</label>
+<label><input type="checkbox" data-type="added" checked> en plus sur B</label>
+<label><input type="checkbox" data-type="modified" checked> modifiés</label>
+{{if .HasSame}}<label><input type="checkbox" data-type="same"> identiques</label>{{end}}</div>
+<table><tr><th>Pert.</th><th>Écart</th><th>Catégorie</th><th>Élément</th><th>A — {{.Diff.A.Name}}</th><th>B — {{.Diff.B.Name}}</th></tr>
+{{range .Diff.Changes}}<tr data-s="{{lower .Name}} {{lower .Key}}" data-t="{{.Type}}"{{if eq .Type "same"}} style="display:none"{{end}}>
+<td class="v">{{.Score}}</td><td><span class="badge {{.Type}}">{{typeLabel .Type}}</span></td><td>{{catLabel .Category}}<br><small>{{.Kind}}</small></td>
+<td>{{.Name}}{{if .Reason}}<br><small>{{.Reason}}</small>{{end}}</td>
+{{if eq .Type "modified"}}<td colspan="2"><ul class="fields">{{range .Fields}}<li><span class="f">{{.Field}}</span> : <del>{{or .A "∅"}}</del> → <ins>{{or .B "∅"}}</ins></li>{{end}}</ul></td>
+{{else}}<td class="v">{{if .A}}{{.A.Version}}{{with .A.Attr "path"}}<br><small>{{.}}</small>{{end}}{{with .A.Attr "resolved"}}<br><small>{{.}}</small>{{end}}{{else}}<span class="muted">—</span>{{end}}</td>
+<td class="v">{{if .B}}{{.B.Version}}{{with .B.Attr "path"}}<br><small>{{.}}</small>{{end}}{{with .B.Attr "resolved"}}<br><small>{{.}}</small>{{end}}{{with .B.Attr "note"}}<br><small class="warn">{{.}}</small>{{end}}{{else}}<span class="muted">—</span>{{end}}</td>{{end}}
+</tr>{{end}}</table>
+</main>{{template "foot" .}}{{end}}
+
+{{define "fleet"}}{{template "head" .}}
+<header><h1>Vue parc — {{len .Fleet.Machines}} poste(s)</h1><span class="muted">Matrice logiciel × machine. Les versions divergentes sont surlignées.</span></header>
+<main>
+<table><tr><th>Poste</th><th>Système</th><th>Relevé du</th><th>Alertes</th></tr>
+{{range .Fleet.Machines}}<tr><td>{{.Name}}{{if .Degraded}} <small class="warn">(dégradé)</small>{{end}}</td><td>{{.OS}} · {{.Arch}}</td><td>{{fmtTime .CreatedAt}}</td>
+<td><span class="badge critical">{{index .Alerts "critical"}}</span> <span class="badge warning">{{index .Alerts "warning"}}</span></td></tr>{{end}}</table>
+<h2>Certificats qui expirent sur le parc</h2>
+{{if .Fleet.Certs}}<table><tr><th>Poste</th><th>Certificat</th><th>Magasin</th><th>Expire le</th><th>Jours</th></tr>
+{{range .Fleet.Certs}}<tr><td>{{.Machine}}</td><td>{{.Name}}</td><td>{{.Store}}</td><td class="v">{{.NotAfter}}</td><td class="{{if lt .DaysLeft 30}}bad{{else}}warn{{end}}">{{.DaysLeft}}</td></tr>{{end}}</table>
+{{else}}<p class="muted">Aucun certificat personnel n'expire dans les 90 jours.</p>{{end}}
+<h2>Matrice</h2>
+<div class="toolbar"><input id="q" type="search" placeholder="Filtrer par nom ou éditeur…">
+<label><input type="checkbox" data-type="same"> afficher aussi les lignes homogènes</label></div>
+<table><tr><th>Élément</th><th>Éditeur</th>{{range .Fleet.Machines}}<th>{{.Name}}</th>{{end}}</tr>
+{{range .Fleet.Rows}}<tr data-s="{{lower .Name}} {{lower .Publisher}}" data-t="{{if .Divergent}}div{{else}}same{{end}}"{{if not .Divergent}} style="display:none"{{end}}>
+<td>{{.Name}}<br><small>{{catLabel .Category}} · {{.Kind}}{{if .Arch}} · {{.Arch}}{{end}}</small></td><td>{{.Publisher}}</td>
+{{$latest := .Latest}}{{$div := .Divergent}}{{range .Versions}}<td class="v{{if eq . ""}} abs{{else if and $div (ne . $latest)}} div{{end}}">{{or . "—"}}</td>{{end}}</tr>{{end}}</table>
+</main>{{template "foot" .}}{{end}}
