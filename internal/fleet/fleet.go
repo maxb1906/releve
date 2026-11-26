@@ -144,6 +144,7 @@ func Build(snaps []*snapshot.Snapshot, categories []string, certDays int, now ti
 func LoadDir(dir, password string) ([]*snapshot.Snapshot, []string, []string) {
 	var snaps []*snapshot.Snapshot
 	var files, warns []string
+	seen := map[string]string{}
 	entries, err := os.ReadDir(dir)
 	if err != nil {
 		return nil, nil, []string{err.Error()}
@@ -162,6 +163,12 @@ func LoadDir(dir, password string) ([]*snapshot.Snapshot, []string, []string) {
 			warns = append(warns, fmt.Sprintf("%s : %v", e.Name(), err))
 			continue
 		}
+		id := s.Name() + "|" + s.CreatedAt.String()
+		if prev, dup := seen[id]; dup {
+			warns = append(warns, fmt.Sprintf("%s : même relevé que %s, ignoré", e.Name(), filepath.Base(prev)))
+			continue
+		}
+		seen[id] = p
 		snaps = append(snaps, s)
 		files = append(files, p)
 	}

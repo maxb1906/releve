@@ -13,8 +13,12 @@ import (
 type builder struct{ s *snapshot.Snapshot }
 
 func (b *builder) e(cat, kind, name, ver, arch string, key []string, attrs map[string]string) {
+	prefix := []string{cat, kind}
+	if cat == snapshot.CatFocus {
+		prefix = []string{cat} // même forme que focus.Entities : focus:<exe>:<dll>
+	}
 	b.s.Entities = append(b.s.Entities, snapshot.Entity{
-		Key: snapshot.MakeKey(append([]string{cat, kind}, key...)...), Category: cat, Kind: kind,
+		Key: snapshot.MakeKey(append(prefix, key...)...), Category: cat, Kind: kind,
 		Name: name, Version: ver, Arch: arch, Attrs: attrs,
 	})
 }
