@@ -17,3 +17,8 @@ Cadrage complet : docs/CADRAGE.md (à lire avant toute tâche).
 - Tests : `go test ./...`
 - Windows : `wails build -platform windows/amd64 -tags webkit2_41`
 - Commits petits et fréquents, messages en français.
+
+## Repères
+- Garanties vérifiées par `internal/guard` (AST) : tout nouvel accès registre passe par `winutil.Open/Sub`, WMI par `winutil.WMIQuery`.
+- `go generate ./internal/eol` régénère la table EOL (réseau au build seulement) ; `go run ./tools/mockgen` régénère l'aperçu frontend.
+- Vérifier la compilation Windows : `GOOS=windows go vet ./...` (et `GOARCH=arm64`).
