@@ -1,36 +1,46 @@
+// Relevé : un seul binaire. Sans argument, interface graphique Wails ;
+// avec arguments, ligne de commande (snapshot, diff, report, focus, fleet…).
 package main
 
 import (
 	"embed"
+	"os"
 
 	"github.com/wailsapp/wails/v2"
 	"github.com/wailsapp/wails/v2/pkg/options"
 	"github.com/wailsapp/wails/v2/pkg/options/assetserver"
+	"github.com/wailsapp/wails/v2/pkg/options/windows"
+
+	"releve/internal/cli"
 )
 
 //go:embed all:frontend/dist
 var assets embed.FS
 
 func main() {
-	// Create an instance of the app structure
+	if len(os.Args) > 1 {
+		cli.AttachParentConsole()
+		os.Exit(cli.Run(os.Args[1:]))
+	}
 	app := NewApp()
-
-	// Create application with options
 	err := wails.Run(&options.App{
-		Title:  "releve",
-		Width:  1024,
-		Height: 768,
+		Title:     "Relevé",
+		Width:     1320,
+		Height:    860,
+		MinWidth:  960,
+		MinHeight: 600,
 		AssetServer: &assetserver.Options{
 			Assets: assets,
 		},
-		BackgroundColour: &options.RGBA{R: 27, G: 38, B: 54, A: 1},
+		BackgroundColour: &options.RGBA{R: 246, G: 247, B: 249, A: 1},
 		OnStartup:        app.startup,
-		Bind: []interface{}{
-			app,
+		Bind:             []interface{}{app},
+		Windows: &windows.Options{
+			Theme: windows.SystemDefault,
 		},
 	})
-
 	if err != nil {
-		println("Error:", err.Error())
+		println("Erreur :", err.Error())
+		os.Exit(1)
 	}
 }
