@@ -1,0 +1,2115 @@
+{
+ "generated_at": "2026-11-26",
+ "source": "https://endoflife.date (API v1) + tables manuelles",
+ "products": {
+  "amazon-corretto": [
+   {
+    "cycle": "8",
+    "eol": "2030-12-31",
+    "is_eol": false,
+    "lts": true,
+    "latest": "8.514.01.1",
+    "label": "8 (LTS)"
+   },
+   {
+    "cycle": "27",
+    "eol": "2027-04-30",
+    "is_eol": false,
+    "latest": "27.0.1.1.4",
+    "label": "27"
+   },
+   {
+    "cycle": "26",
+    "eol": "2026-10-31",
+    "is_eol": true,
+    "latest": "26.0.2.11.1",
+    "label": "26"
+   },
+   {
+    "cycle": "25",
+    "eol": "2032-10-31",
+    "is_eol": false,
+    "lts": true,
+    "latest": "25.0.5.1.2",
+    "label": "25 (LTS)"
+   },
+   {
+    "cycle": "24",
+    "eol": "2025-10-31",
+    "is_eol": true,
+    "latest": "24.0.2.12.1",
+    "label": "24"
+   },
+   {
+    "cycle": "23",
+    "eol": "2025-04-30",
+    "is_eol": true,
+    "latest": "23.0.2.7.1",
+    "label": "23"
+   },
+   {
+    "cycle": "22",
+    "eol": "2024-10-15",
+    "is_eol": true,
+    "latest": "22.0.2.9.1",
+    "label": "22"
+   },
+   {
+    "cycle": "21",
+    "eol": "2030-10-31",
+    "is_eol": false,
+    "lts": true,
+    "latest": "21.0.13.1.2",
+    "label": "21 (LTS)"
+   },
+   {
+    "cycle": "20",
+    "eol": "2023-10-17",
+    "is_eol": true,
+    "latest": "20.0.2.10.1",
+    "label": "20"
+   },
+   {
+    "cycle": "19",
+    "eol": "2023-04-19",
+    "is_eol": true,
+    "latest": "19.0.2.7.1",
+    "label": "19"
+   },
+   {
+    "cycle": "18",
+    "eol": "2022-10-18",
+    "is_eol": true,
+    "latest": "18.0.2.9.1",
+    "label": "18"
+   },
+   {
+    "cycle": "17",
+    "eol": "2029-10-31",
+    "is_eol": false,
+    "lts": true,
+    "latest": "17.0.21.1.2",
+    "label": "17 (LTS)"
+   },
+   {
+    "cycle": "16",
+    "eol": "2021-10-19",
+    "is_eol": true,
+    "latest": "16.0.2.7.1",
+    "label": "16"
+   },
+   {
+    "cycle": "15",
+    "eol": "2021-04-20",
+    "is_eol": true,
+    "latest": "15.0.2.7.1",
+    "label": "15"
+   },
+   {
+    "cycle": "11",
+    "eol": "2032-01-31",
+    "is_eol": false,
+    "lts": true,
+    "latest": "11.0.33.1.1",
+    "label": "11 (LTS)"
+   }
+  ],
+  "azul-zulu": [
+   {
+    "cycle": "9",
+    "eol": "2018-03-31",
+    "is_eol": true,
+    "latest": "9.0.7.1",
+    "label": "9 (STS)"
+   },
+   {
+    "cycle": "8",
+    "eol": "2030-12-31",
+    "is_eol": false,
+    "lts": true,
+    "latest": "8.96.0.205",
+    "label": "8 (LTS)"
+   },
+   {
+    "cycle": "7",
+    "eol": "2022-07-31",
+    "is_eol": true,
+    "lts": true,
+    "latest": "7.56",
+    "label": "7 (LTS)"
+   },
+   {
+    "cycle": "6",
+    "eol": "2018-12-31",
+    "is_eol": true,
+    "lts": true,
+    "latest": "N/A",
+    "label": "6 (LTS)"
+   },
+   {
+    "cycle": "27",
+    "eol": "2027-03-31",
+    "is_eol": false,
+    "latest": "27.28.101",
+    "label": "27"
+   },
+   {
+    "cycle": "26",
+    "eol": "2026-09-30",
+    "is_eol": true,
+    "latest": "26.32.203",
+    "label": "26"
+   },
+   {
+    "cycle": "25",
+    "eol": "2033-09-30",
+    "is_eol": false,
+    "lts": true,
+    "latest": "25.36.205",
+    "label": "25 (LTS)"
+   },
+   {
+    "cycle": "24",
+    "eol": "2025-09-16",
+    "is_eol": true,
+    "latest": "24.32.13",
+    "label": "24"
+   },
+   {
+    "cycle": "23",
+    "eol": "2025-03-18",
+    "is_eol": true,
+    "latest": "23.32.11",
+    "label": "23"
+   },
+   {
+    "cycle": "22",
+    "eol": "2024-09-17",
+    "is_eol": true,
+    "latest": "22.32.15",
+    "label": "22"
+   },
+   {
+    "cycle": "21",
+    "eol": "2031-09-30",
+    "is_eol": false,
+    "lts": true,
+    "latest": "21.52.203",
+    "label": "21 (LTS)"
+   },
+   {
+    "cycle": "20",
+    "eol": "2023-09-19",
+    "is_eol": true,
+    "latest": "20.32.11",
+    "label": "20 (STS)"
+   },
+   {
+    "cycle": "19",
+    "eol": "2023-03-31",
+    "is_eol": true,
+    "latest": "19.32.13",
+    "label": "19 (STS)"
+   },
+   {
+    "cycle": "18",
+    "eol": "2022-09-30",
+    "is_eol": true,
+    "latest": "18.32.13",
+    "label": "18 (STS)"
+   },
+   {
+    "cycle": "17",
+    "eol": "2029-09-30",
+    "is_eol": false,
+    "lts": true,
+    "latest": "17.68.203",
+    "label": "17 (LTS)"
+   },
+   {
+    "cycle": "16",
+    "eol": "2021-09-30",
+    "is_eol": true,
+    "latest": "16.32.15",
+    "label": "16 (STS)"
+   },
+   {
+    "cycle": "15",
+    "eol": "2023-03-31",
+    "is_eol": true,
+    "latest": "15.46.17",
+    "label": "15 (MTS)"
+   },
+   {
+    "cycle": "14",
+    "eol": "2020-09-30",
+    "is_eol": true,
+    "latest": "14.29.23",
+    "label": "14 (STS)"
+   },
+   {
+    "cycle": "13",
+    "eol": "2023-03-31",
+    "is_eol": true,
+    "latest": "13.54.17",
+    "label": "13 (MTS)"
+   },
+   {
+    "cycle": "12",
+    "eol": "2019-09-30",
+    "is_eol": true,
+    "latest": "12.3.11",
+    "label": "12 (STS)"
+   },
+   {
+    "cycle": "11",
+    "eol": "2032-01-31",
+    "is_eol": false,
+    "lts": true,
+    "latest": "11.90.205",
+    "label": "11 (LTS)"
+   },
+   {
+    "cycle": "10",
+    "eol": "2018-09-30",
+    "is_eol": true,
+    "latest": "10.3.5",
+    "label": "10 (STS)"
+   }
+  ],
+  "dotnet": [
+   {
+    "cycle": "9",
+    "eol": "2026-11-10",
+    "is_eol": true,
+    "latest": "9.0.23",
+    "label": "9"
+   },
+   {
+    "cycle": "8",
+    "eol": "2026-11-10",
+    "is_eol": true,
+    "lts": true,
+    "latest": "8.0.34",
+    "label": "8 (LTS)"
+   },
+   {
+    "cycle": "7",
+    "eol": "2024-05-14",
+    "is_eol": true,
+    "latest": "7.0.20",
+    "label": "7"
+   },
+   {
+    "cycle": "6",
+    "eol": "2024-11-12",
+    "is_eol": true,
+    "lts": true,
+    "latest": "6.0.36",
+    "label": "6 (LTS)"
+   },
+   {
+    "cycle": "5",
+    "eol": "2022-05-10",
+    "is_eol": true,
+    "latest": "5.0.17",
+    "label": "5"
+   },
+   {
+    "cycle": "3.1",
+    "eol": "2022-12-13",
+    "is_eol": true,
+    "lts": true,
+    "latest": "3.1.32",
+    "label": "Core 3.1 (LTS)"
+   },
+   {
+    "cycle": "3.0",
+    "eol": "2020-03-03",
+    "is_eol": true,
+    "latest": "3.0.3",
+    "label": "Core 3.0"
+   },
+   {
+    "cycle": "2.2",
+    "eol": "2019-12-23",
+    "is_eol": true,
+    "latest": "2.2.8",
+    "label": "Core 2.2"
+   },
+   {
+    "cycle": "2.1",
+    "eol": "2021-08-21",
+    "is_eol": true,
+    "lts": true,
+    "latest": "2.1.30",
+    "label": "Core 2.1 (LTS)"
+   },
+   {
+    "cycle": "2.0",
+    "eol": "2018-10-01",
+    "is_eol": true,
+    "latest": "2.0.9",
+    "label": "Core 2.0"
+   },
+   {
+    "cycle": "11",
+    "eol": "2028-11-14",
+    "is_eol": false,
+    "latest": "11.0.0",
+    "label": "11"
+   },
+   {
+    "cycle": "10",
+    "eol": "2028-11-14",
+    "is_eol": false,
+    "lts": true,
+    "latest": "10.0.15",
+    "label": "10 (LTS)"
+   },
+   {
+    "cycle": "1.1",
+    "eol": "2019-06-27",
+    "is_eol": true,
+    "latest": "1.1.13",
+    "label": "Core 1.1"
+   },
+   {
+    "cycle": "1.0",
+    "eol": "2019-06-27",
+    "is_eol": true,
+    "latest": "1.0.16",
+    "label": "Core 1.0"
+   }
+  ],
+  "dotnetfx": [
+   {
+    "cycle": "4.8.1",
+    "is_eol": false,
+    "label": "4.8.1"
+   },
+   {
+    "cycle": "4.8",
+    "is_eol": false,
+    "label": "4.8"
+   },
+   {
+    "cycle": "4.7.2",
+    "is_eol": false,
+    "label": "4.7.2"
+   },
+   {
+    "cycle": "4.7.1",
+    "is_eol": false,
+    "label": "4.7.1"
+   },
+   {
+    "cycle": "4.7",
+    "is_eol": false,
+    "label": "4.7"
+   },
+   {
+    "cycle": "4.6.2",
+    "eol": "2027-01-12",
+    "is_eol": false,
+    "label": "4.6.2"
+   },
+   {
+    "cycle": "4.6.1",
+    "eol": "2022-04-26",
+    "is_eol": true,
+    "label": "4.6.1"
+   },
+   {
+    "cycle": "4.6",
+    "eol": "2022-04-26",
+    "is_eol": true,
+    "label": "4.6"
+   },
+   {
+    "cycle": "4.5.2",
+    "eol": "2022-04-26",
+    "is_eol": true,
+    "label": "4.5.2"
+   },
+   {
+    "cycle": "4.5.1",
+    "eol": "2016-01-12",
+    "is_eol": true,
+    "label": "4.5.1"
+   },
+   {
+    "cycle": "4.5",
+    "eol": "2016-01-12",
+    "is_eol": true,
+    "label": "4.5"
+   },
+   {
+    "cycle": "4.0",
+    "eol": "2016-01-12",
+    "is_eol": true,
+    "label": "4.0"
+   },
+   {
+    "cycle": "3.5-sp1",
+    "eol": "2029-01-09",
+    "is_eol": false,
+    "label": "3.5 SP1"
+   }
+  ],
+  "eclipse-temurin": [
+   {
+    "cycle": "8",
+    "eol": "2030-12-31",
+    "is_eol": false,
+    "lts": true,
+    "latest": "8u514-b01",
+    "label": "8 (LTS)"
+   },
+   {
+    "cycle": "27",
+    "eol": "2027-03-23",
+    "is_eol": false,
+    "latest": "27.0.1.1+4",
+    "label": "27"
+   },
+   {
+    "cycle": "26",
+    "eol": "2026-09-22",
+    "is_eol": true,
+    "latest": "26.0.2.1+1",
+    "label": "26"
+   },
+   {
+    "cycle": "25",
+    "eol": "2031-09-30",
+    "is_eol": false,
+    "lts": true,
+    "latest": "25.0.5.1+2",
+    "label": "25 (LTS)"
+   },
+   {
+    "cycle": "24",
+    "eol": "2025-09-22",
+    "is_eol": true,
+    "latest": "24.0.2+12",
+    "label": "24"
+   },
+   {
+    "cycle": "23",
+    "eol": "2025-03-18",
+    "is_eol": true,
+    "latest": "23.0.2+7",
+    "label": "23"
+   },
+   {
+    "cycle": "22",
+    "eol": "2024-09-17",
+    "is_eol": true,
+    "latest": "22.0.2+9",
+    "label": "22"
+   },
+   {
+    "cycle": "21",
+    "eol": "2029-12-31",
+    "is_eol": false,
+    "lts": true,
+    "latest": "21.0.13.1+2",
+    "label": "21 (LTS)"
+   },
+   {
+    "cycle": "20",
+    "eol": "2023-09-19",
+    "is_eol": true,
+    "latest": "20.0.2+9",
+    "label": "20"
+   },
+   {
+    "cycle": "19",
+    "eol": "2023-03-31",
+    "is_eol": true,
+    "latest": "19.0.2+7",
+    "label": "19"
+   },
+   {
+    "cycle": "18",
+    "eol": "2022-09-30",
+    "is_eol": true,
+    "latest": "18.0.2.1+1",
+    "label": "18"
+   },
+   {
+    "cycle": "17",
+    "eol": "2027-10-31",
+    "is_eol": false,
+    "lts": true,
+    "latest": "17.0.21.1+2",
+    "label": "17 (LTS)"
+   },
+   {
+    "cycle": "16",
+    "eol": "2021-09-30",
+    "is_eol": true,
+    "latest": "16.0.2+7",
+    "label": "16"
+   },
+   {
+    "cycle": "11",
+    "eol": "2027-10-31",
+    "is_eol": false,
+    "lts": true,
+    "latest": "11.0.33.1+1",
+    "label": "11 (LTS)"
+   }
+  ],
+  "microsoft-build-of-openjdk": [
+   {
+    "cycle": "25",
+    "eol": "2030-09-30",
+    "is_eol": false,
+    "lts": true,
+    "latest": "25.0.5.1",
+    "label": "25 (LTS)"
+   },
+   {
+    "cycle": "21",
+    "eol": "2028-09-30",
+    "is_eol": false,
+    "lts": true,
+    "latest": "21.0.13.1",
+    "label": "21 (LTS)"
+   },
+   {
+    "cycle": "17",
+    "eol": "2027-09-30",
+    "is_eol": false,
+    "lts": true,
+    "latest": "17.0.21.1",
+    "label": "17 (LTS)"
+   },
+   {
+    "cycle": "11",
+    "eol": "2027-09-30",
+    "is_eol": false,
+    "lts": true,
+    "latest": "11.0.33.1",
+    "label": "11 (LTS)"
+   }
+  ],
+  "mssqlserver": [
+   {
+    "cycle": "9.00-sp3",
+    "eol": "2012-01-10",
+    "is_eol": true,
+    "latest": "9.00.4309 CU11",
+    "label": "2005 'Yukon' SP3"
+   },
+   {
+    "cycle": "9.00-sp2",
+    "eol": "2010-01-12",
+    "is_eol": true,
+    "latest": "9.00.3325 CU13",
+    "label": "2005 'Yukon' SP2"
+   },
+   {
+    "cycle": "9.0-sp4",
+    "eol": "2016-04-12",
+    "is_eol": true,
+    "latest": "9.0.5324.0 QFE",
+    "label": "2005 'Yukon' SP4"
+   },
+   {
+    "cycle": "9.0-sp1",
+    "eol": "2008-04-08",
+    "is_eol": true,
+    "latest": "9.0.2233",
+    "label": "2005 'Yukon' SP1"
+   },
+   {
+    "cycle": "9.0",
+    "eol": "2007-07-10",
+    "is_eol": true,
+    "latest": "9.0.1399",
+    "label": "2005 'Yukon'"
+   },
+   {
+    "cycle": "8.0-sp4",
+    "eol": "2013-04-09",
+    "is_eol": true,
+    "latest": "8.0.2305 QFE",
+    "label": "2000 'Shiloh' SP4"
+   },
+   {
+    "cycle": "7.0-sp4",
+    "eol": "2011-01-11",
+    "is_eol": true,
+    "latest": "7.0.1152",
+    "label": "7.0 'Sphinx' SP4"
+   },
+   {
+    "cycle": "6.50-sp5a",
+    "eol": "2002-01-01",
+    "is_eol": true,
+    "latest": "6.50.480",
+    "label": "6.5 'Hydra' SP5a"
+   },
+   {
+    "cycle": "6.0-sp3",
+    "eol": "1999-03-31",
+    "is_eol": true,
+    "latest": "6.0.151",
+    "label": "6.0 'SQL95' SP3"
+   },
+   {
+    "cycle": "17.0",
+    "eol": "2036-01-06",
+    "is_eol": false,
+    "latest": "17.0.5065.9 CU11",
+    "label": "2025"
+   },
+   {
+    "cycle": "16.0",
+    "eol": "2033-01-11",
+    "is_eol": false,
+    "latest": "16.0.4325.4 CU28",
+    "label": "2022 'Dallas'"
+   },
+   {
+    "cycle": "15.0",
+    "eol": "2030-01-08",
+    "is_eol": false,
+    "latest": "15.0.4510.2 CU32+GDR",
+    "label": "2019 'Aris/Seattle'"
+   },
+   {
+    "cycle": "14.0",
+    "eol": "2027-10-12",
+    "is_eol": false,
+    "latest": "14.0.3570.2 CU31+GDR",
+    "label": "2017 'Helsinki'"
+   },
+   {
+    "cycle": "13.0-sp3-acp",
+    "eol": "2026-07-14",
+    "is_eol": true,
+    "latest": "13.0.7095.1 Azure Connect pack+GDR",
+    "label": "2016 SP3 Azure Connect Pack"
+   },
+   {
+    "cycle": "13.0-sp3",
+    "eol": "2026-07-14",
+    "is_eol": true,
+    "latest": "13.0.6500.1 GDR",
+    "label": "2016 SP3"
+   },
+   {
+    "cycle": "13.0-sp2",
+    "eol": "2022-10-11",
+    "is_eol": true,
+    "latest": "13.0.5893.48 CU17+GDR",
+    "label": "2016 SP2"
+   },
+   {
+    "cycle": "13.0-sp1",
+    "eol": "2019-07-09",
+    "is_eol": true,
+    "latest": "13.0.4604.0 CU15+GDR",
+    "label": "2016 SP1"
+   },
+   {
+    "cycle": "13.0",
+    "eol": "2018-01-09",
+    "is_eol": true,
+    "latest": "13.0.2218.0 CU9+GDR",
+    "label": "2016"
+   },
+   {
+    "cycle": "12.0-sp3",
+    "eol": "2024-07-09",
+    "is_eol": true,
+    "latest": "12.0.6449.1 CU4+GDR",
+    "label": "2014 'Hekaton' SP3"
+   },
+   {
+    "cycle": "12.0-sp2",
+    "eol": "2020-01-14",
+    "is_eol": true,
+    "latest": "12.0.5687.1 CU18",
+    "label": "2014 'Hekaton' SP2"
+   },
+   {
+    "cycle": "12.0-sp1",
+    "eol": "2017-10-10",
+    "is_eol": true,
+    "latest": "12.0.4522.0 CU13",
+    "label": "2014 'Hekaton' SP1"
+   },
+   {
+    "cycle": "12.0",
+    "eol": "2016-07-12",
+    "is_eol": true,
+    "latest": "12.0.2569.0 CU14",
+    "label": "2014 'Hekaton'"
+   },
+   {
+    "cycle": "11.0-sp4",
+    "eol": "2022-07-12",
+    "is_eol": true,
+    "latest": "11.0.7512.11 GDR",
+    "label": "2012 'Denali' SP4"
+   },
+   {
+    "cycle": "11.0-sp3",
+    "eol": "2018-10-09",
+    "is_eol": true,
+    "latest": "11.0.6614.2 CU10+QFE",
+    "label": "2012 'Denali' SP3"
+   },
+   {
+    "cycle": "11.0-sp2",
+    "eol": "2017-01-10",
+    "is_eol": true,
+    "latest": "11.0.5678.0 CU16",
+    "label": "2012 'Denali' SP2"
+   },
+   {
+    "cycle": "11.0-sp1",
+    "eol": "2015-07-14",
+    "is_eol": true,
+    "latest": "11.0.3513.0 CU13+QFE",
+    "label": "2012 'Denali' SP1"
+   },
+   {
+    "cycle": "11.0",
+    "eol": "2014-01-14",
+    "is_eol": true,
+    "latest": "11.0.2424.0 CU11",
+    "label": "2012 'Denali'"
+   },
+   {
+    "cycle": "10.50-sp3",
+    "eol": "2019-07-09",
+    "is_eol": true,
+    "latest": "10.50.6785.2 GDR",
+    "label": "2008 R2 'Kilimanjaro' SP3"
+   },
+   {
+    "cycle": "10.50-sp2",
+    "eol": "2015-10-13",
+    "is_eol": true,
+    "latest": "10.50.4339.0 CU13+QFE",
+    "label": "2008 R2 'Kilimanjaro' SP2"
+   },
+   {
+    "cycle": "10.50-sp1",
+    "eol": "2013-10-08",
+    "is_eol": true,
+    "latest": "10.50.2881.0 CU14",
+    "label": "2008 R2 'Kilimanjaro' SP1"
+   },
+   {
+    "cycle": "10.50-r2",
+    "eol": "2012-07-10",
+    "is_eol": true,
+    "latest": "10.50.1815.0 CU13",
+    "label": "2008 'Kilimanjaro' R2"
+   },
+   {
+    "cycle": "10.00-sp3",
+    "eol": "2015-10-13",
+    "is_eol": true,
+    "latest": "10.00.5861 CU16+QFE",
+    "label": "2008 'Katmai' SP3"
+   },
+   {
+    "cycle": "10.00-sp2",
+    "eol": "2012-10-09",
+    "is_eol": true,
+    "latest": "10.00.4371 CU10+QFE",
+    "label": "2008 'Katmai' SP2"
+   },
+   {
+    "cycle": "10.00-sp1",
+    "eol": "2011-10-11",
+    "is_eol": true,
+    "latest": "10.00.2850 CU16",
+    "label": "2008 'Katmai' SP1"
+   },
+   {
+    "cycle": "10.00",
+    "eol": "2010-04-13",
+    "is_eol": true,
+    "latest": "10.00.1835 CU10",
+    "label": "2008 'Katmai'"
+   },
+   {
+    "cycle": "10.0-sp4",
+    "eol": "2019-07-09",
+    "is_eol": true,
+    "latest": "10.0.6814.4 CU17+GDR",
+    "label": "2008 'Katmai' SP4"
+   }
+  ],
+  "nodejs": [
+   {
+    "cycle": "9",
+    "eol": "2018-06-30",
+    "is_eol": true,
+    "latest": "9.11.2",
+    "label": "9"
+   },
+   {
+    "cycle": "8",
+    "eol": "2019-12-31",
+    "is_eol": true,
+    "lts": true,
+    "latest": "8.17.0",
+    "label": "8 (LTS)"
+   },
+   {
+    "cycle": "7",
+    "eol": "2017-06-30",
+    "is_eol": true,
+    "latest": "7.10.1",
+    "label": "7"
+   },
+   {
+    "cycle": "6",
+    "eol": "2019-04-30",
+    "is_eol": true,
+    "lts": true,
+    "latest": "6.17.1",
+    "label": "6 (LTS)"
+   },
+   {
+    "cycle": "5",
+    "eol": "2016-06-30",
+    "is_eol": true,
+    "latest": "5.12.0",
+    "label": "5"
+   },
+   {
+    "cycle": "4",
+    "eol": "2018-04-30",
+    "is_eol": true,
+    "lts": true,
+    "latest": "4.9.1",
+    "label": "4 (LTS)"
+   },
+   {
+    "cycle": "3",
+    "is_eol": true,
+    "latest": "3.3.1",
+    "label": "3"
+   },
+   {
+    "cycle": "26",
+    "eol": "2029-04-30",
+    "is_eol": false,
+    "lts": true,
+    "latest": "26.13.1",
+    "label": "26 (LTS)"
+   },
+   {
+    "cycle": "25",
+    "eol": "2026-06-01",
+    "is_eol": true,
+    "latest": "25.9.0",
+    "label": "25"
+   },
+   {
+    "cycle": "24",
+    "eol": "2028-04-30",
+    "is_eol": false,
+    "lts": true,
+    "latest": "24.22.3",
+    "label": "24 (LTS)"
+   },
+   {
+    "cycle": "23",
+    "eol": "2025-06-01",
+    "is_eol": true,
+    "latest": "23.11.1",
+    "label": "23"
+   },
+   {
+    "cycle": "22",
+    "eol": "2027-04-30",
+    "is_eol": false,
+    "lts": true,
+    "latest": "22.23.5",
+    "label": "22 (LTS)"
+   },
+   {
+    "cycle": "21",
+    "eol": "2024-06-01",
+    "is_eol": true,
+    "latest": "21.7.3",
+    "label": "21"
+   },
+   {
+    "cycle": "20",
+    "eol": "2026-04-30",
+    "is_eol": true,
+    "lts": true,
+    "latest": "20.20.2",
+    "label": "20 (LTS)"
+   },
+   {
+    "cycle": "2",
+    "is_eol": true,
+    "latest": "2.5.0",
+    "label": "2"
+   },
+   {
+    "cycle": "19",
+    "eol": "2023-06-01",
+    "is_eol": true,
+    "latest": "19.9.0",
+    "label": "19"
+   },
+   {
+    "cycle": "18",
+    "eol": "2025-04-30",
+    "is_eol": true,
+    "lts": true,
+    "latest": "18.20.8",
+    "label": "18 (LTS)"
+   },
+   {
+    "cycle": "17",
+    "eol": "2022-06-01",
+    "is_eol": true,
+    "latest": "17.9.1",
+    "label": "17"
+   },
+   {
+    "cycle": "16",
+    "eol": "2023-09-11",
+    "is_eol": true,
+    "lts": true,
+    "latest": "16.20.2",
+    "label": "16 (LTS)"
+   },
+   {
+    "cycle": "15",
+    "eol": "2021-06-01",
+    "is_eol": true,
+    "latest": "15.14.0",
+    "label": "15"
+   },
+   {
+    "cycle": "14",
+    "eol": "2023-04-30",
+    "is_eol": true,
+    "lts": true,
+    "latest": "14.21.3",
+    "label": "14 (LTS)"
+   },
+   {
+    "cycle": "13",
+    "eol": "2020-06-01",
+    "is_eol": true,
+    "latest": "13.14.0",
+    "label": "13"
+   },
+   {
+    "cycle": "12",
+    "eol": "2022-04-30",
+    "is_eol": true,
+    "lts": true,
+    "latest": "12.22.12",
+    "label": "12 (LTS)"
+   },
+   {
+    "cycle": "11",
+    "eol": "2019-06-30",
+    "is_eol": true,
+    "latest": "11.15.0",
+    "label": "11"
+   },
+   {
+    "cycle": "10",
+    "eol": "2021-04-30",
+    "is_eol": true,
+    "lts": true,
+    "latest": "10.24.1",
+    "label": "10 (LTS)"
+   },
+   {
+    "cycle": "1",
+    "is_eol": true,
+    "latest": "1.8.4",
+    "label": "1"
+   }
+  ],
+  "office": [
+   {
+    "cycle": "2024-ltsc",
+    "eol": "2029-10-09",
+    "is_eol": false,
+    "lts": true,
+    "label": "2024 LTSC (LTS)"
+   },
+   {
+    "cycle": "2024",
+    "eol": "2029-10-09",
+    "is_eol": false,
+    "label": "2024"
+   },
+   {
+    "cycle": "2021",
+    "eol": "2026-10-13",
+    "is_eol": true,
+    "label": "2021"
+   },
+   {
+    "cycle": "2019",
+    "eol": "2025-10-14",
+    "is_eol": true,
+    "label": "2019"
+   },
+   {
+    "cycle": "2016",
+    "eol": "2025-10-14",
+    "is_eol": true,
+    "label": "2016"
+   },
+   {
+    "cycle": "2013",
+    "eol": "2023-04-11",
+    "is_eol": true,
+    "label": "2013 SP1"
+   },
+   {
+    "cycle": "2011-for-mac",
+    "eol": "2017-10-10",
+    "is_eol": true,
+    "label": "2011 for Mac SP3"
+   },
+   {
+    "cycle": "2010",
+    "eol": "2020-10-13",
+    "is_eol": true,
+    "label": "2010 SP2"
+   },
+   {
+    "cycle": "2008-for-mac",
+    "eol": "2013-04-09",
+    "is_eol": true,
+    "label": "2008 for Mac SP2"
+   },
+   {
+    "cycle": "2007",
+    "eol": "2017-10-10",
+    "is_eol": true,
+    "label": "2007 SP3"
+   },
+   {
+    "cycle": "2003",
+    "eol": "2014-04-08",
+    "is_eol": true,
+    "label": "2003"
+   }
+  ],
+  "oracle-jdk": [
+   {
+    "cycle": "9",
+    "eol": "2018-03-20",
+    "is_eol": true,
+    "latest": "9.0.4",
+    "label": "9"
+   },
+   {
+    "cycle": "8",
+    "eol": "2022-03-31",
+    "is_eol": true,
+    "lts": true,
+    "latest": "8u511b33",
+    "label": "8 (LTS)"
+   },
+   {
+    "cycle": "7",
+    "eol": "2019-07-31",
+    "is_eol": true,
+    "lts": true,
+    "latest": "7u351",
+    "label": "7 (LTS)"
+   },
+   {
+    "cycle": "6",
+    "eol": "2018-12-31",
+    "is_eol": true,
+    "latest": "6u211",
+    "label": "6"
+   },
+   {
+    "cycle": "5",
+    "eol": "2009-10-30",
+    "is_eol": true,
+    "latest": "5.0u85",
+    "label": "5"
+   },
+   {
+    "cycle": "27",
+    "eol": "2027-03-31",
+    "is_eol": false,
+    "latest": "27.0.1.0.3",
+    "label": "27"
+   },
+   {
+    "cycle": "26",
+    "eol": "2026-09-18",
+    "is_eol": true,
+    "latest": "26.0.2.1",
+    "label": "26"
+   },
+   {
+    "cycle": "25",
+    "eol": "2030-09-30",
+    "is_eol": false,
+    "lts": true,
+    "latest": "25.0.5.0.3",
+    "label": "25 (LTS)"
+   },
+   {
+    "cycle": "24",
+    "eol": "2025-09-16",
+    "is_eol": true,
+    "latest": "24.0.2",
+    "label": "24"
+   },
+   {
+    "cycle": "23",
+    "eol": "2025-03-18",
+    "is_eol": true,
+    "latest": "23.0.2",
+    "label": "23"
+   },
+   {
+    "cycle": "22",
+    "eol": "2024-09-17",
+    "is_eol": true,
+    "latest": "22.0.2",
+    "label": "22"
+   },
+   {
+    "cycle": "21",
+    "eol": "2028-09-30",
+    "is_eol": false,
+    "lts": true,
+    "latest": "21.0.13.0.3",
+    "label": "21 (LTS)"
+   },
+   {
+    "cycle": "20",
+    "eol": "2023-09-19",
+    "is_eol": true,
+    "latest": "20.0.2",
+    "label": "20"
+   },
+   {
+    "cycle": "19",
+    "eol": "2023-03-21",
+    "is_eol": true,
+    "latest": "19.0.2",
+    "label": "19"
+   },
+   {
+    "cycle": "18",
+    "eol": "2022-09-20",
+    "is_eol": true,
+    "latest": "18.0.2.1",
+    "label": "18"
+   },
+   {
+    "cycle": "17",
+    "eol": "2026-09-30",
+    "is_eol": true,
+    "lts": true,
+    "latest": "17.0.21.0.3",
+    "label": "17 (LTS)"
+   },
+   {
+    "cycle": "16",
+    "eol": "2021-09-14",
+    "is_eol": true,
+    "latest": "16.0.2",
+    "label": "16"
+   },
+   {
+    "cycle": "15",
+    "eol": "2021-03-16",
+    "is_eol": true,
+    "latest": "15.0.2",
+    "label": "15"
+   },
+   {
+    "cycle": "14",
+    "eol": "2020-09-16",
+    "is_eol": true,
+    "latest": "14.0.2",
+    "label": "14"
+   },
+   {
+    "cycle": "13",
+    "eol": "2020-03-17",
+    "is_eol": true,
+    "latest": "13.0.2",
+    "label": "13"
+   },
+   {
+    "cycle": "12",
+    "eol": "2019-09-17",
+    "is_eol": true,
+    "latest": "12.0.2",
+    "label": "12"
+   },
+   {
+    "cycle": "11",
+    "eol": "2023-09-30",
+    "is_eol": true,
+    "lts": true,
+    "latest": "11.0.33.0.3",
+    "label": "11 (LTS)"
+   },
+   {
+    "cycle": "10",
+    "eol": "2018-09-25",
+    "is_eol": true,
+    "latest": "10.0.2",
+    "label": "10"
+   },
+   {
+    "cycle": "1.4",
+    "eol": "2008-10-30",
+    "is_eol": true,
+    "latest": "1.4.2_42",
+    "label": "1.4"
+   },
+   {
+    "cycle": "1.3",
+    "eol": "2006-03-31",
+    "is_eol": true,
+    "latest": "1.3.1_32",
+    "label": "1.3"
+   },
+   {
+    "cycle": "1.2",
+    "eol": "2003-11-30",
+    "is_eol": true,
+    "latest": "1.2.2_18",
+    "label": "1.2"
+   },
+   {
+    "cycle": "1.1",
+    "eol": "2002-10-09",
+    "is_eol": true,
+    "latest": "1.1.8_010",
+    "label": "1.1"
+   },
+   {
+    "cycle": "1.0",
+    "eol": "1996-05-07",
+    "is_eol": true,
+    "latest": "1.0.2",
+    "label": "1.0"
+   }
+  ],
+  "powershell": [
+   {
+    "cycle": "7.7",
+    "eol": "2028-11-14",
+    "is_eol": false,
+    "latest": "7.7.0",
+    "label": "7.7"
+   },
+   {
+    "cycle": "7.6",
+    "eol": "2028-11-14",
+    "is_eol": false,
+    "lts": true,
+    "latest": "7.6.10",
+    "label": "7.6 (LTS)"
+   },
+   {
+    "cycle": "7.5",
+    "eol": "2026-11-10",
+    "is_eol": true,
+    "latest": "7.5.13",
+    "label": "7.5"
+   },
+   {
+    "cycle": "7.4",
+    "eol": "2026-11-10",
+    "is_eol": true,
+    "lts": true,
+    "latest": "7.4.22",
+    "label": "7.4 (LTS)"
+   },
+   {
+    "cycle": "7.3",
+    "eol": "2024-05-08",
+    "is_eol": true,
+    "latest": "7.3.12",
+    "label": "7.3"
+   },
+   {
+    "cycle": "7.2",
+    "eol": "2024-11-08",
+    "is_eol": true,
+    "lts": true,
+    "latest": "7.2.24",
+    "label": "7.2 (LTS)"
+   },
+   {
+    "cycle": "7.1",
+    "eol": "2022-05-08",
+    "is_eol": true,
+    "latest": "7.1.7",
+    "label": "7.1"
+   },
+   {
+    "cycle": "7.0",
+    "eol": "2022-12-03",
+    "is_eol": true,
+    "lts": true,
+    "latest": "7.0.13",
+    "label": "7.0 (LTS)"
+   },
+   {
+    "cycle": "6.2",
+    "eol": "2020-09-04",
+    "is_eol": true,
+    "latest": "6.2.7",
+    "label": "6.2"
+   },
+   {
+    "cycle": "6.1",
+    "eol": "2019-09-28",
+    "is_eol": true,
+    "latest": "6.1.6",
+    "label": "6.1"
+   },
+   {
+    "cycle": "6.0",
+    "eol": "2019-02-13",
+    "is_eol": true,
+    "latest": "6.0.5",
+    "label": "6.0"
+   }
+  ],
+  "python": [
+   {
+    "cycle": "3.9",
+    "eol": "2025-10-31",
+    "is_eol": true,
+    "latest": "3.9.25",
+    "label": "3.9"
+   },
+   {
+    "cycle": "3.8",
+    "eol": "2024-10-07",
+    "is_eol": true,
+    "latest": "3.8.20",
+    "label": "3.8"
+   },
+   {
+    "cycle": "3.7",
+    "eol": "2023-06-27",
+    "is_eol": true,
+    "latest": "3.7.17",
+    "label": "3.7"
+   },
+   {
+    "cycle": "3.6",
+    "eol": "2021-12-23",
+    "is_eol": true,
+    "latest": "3.6.15",
+    "label": "3.6"
+   },
+   {
+    "cycle": "3.5",
+    "eol": "2020-09-30",
+    "is_eol": true,
+    "latest": "3.5.10",
+    "label": "3.5"
+   },
+   {
+    "cycle": "3.4",
+    "eol": "2019-03-18",
+    "is_eol": true,
+    "latest": "3.4.10",
+    "label": "3.4"
+   },
+   {
+    "cycle": "3.3",
+    "eol": "2017-09-29",
+    "is_eol": true,
+    "latest": "3.3.7",
+    "label": "3.3"
+   },
+   {
+    "cycle": "3.2",
+    "eol": "2016-02-20",
+    "is_eol": true,
+    "latest": "3.2.6",
+    "label": "3.2"
+   },
+   {
+    "cycle": "3.15",
+    "eol": "2031-10-31",
+    "is_eol": false,
+    "latest": "3.15.2",
+    "label": "3.15"
+   },
+   {
+    "cycle": "3.14",
+    "eol": "2030-10-31",
+    "is_eol": false,
+    "latest": "3.14.10",
+    "label": "3.14"
+   },
+   {
+    "cycle": "3.13",
+    "eol": "2029-10-31",
+    "is_eol": false,
+    "latest": "3.13.18",
+    "label": "3.13"
+   },
+   {
+    "cycle": "3.12",
+    "eol": "2028-10-31",
+    "is_eol": false,
+    "latest": "3.12.16",
+    "label": "3.12"
+   },
+   {
+    "cycle": "3.11",
+    "eol": "2027-10-31",
+    "is_eol": false,
+    "latest": "3.11.18",
+    "label": "3.11"
+   },
+   {
+    "cycle": "3.10",
+    "eol": "2026-10-01",
+    "is_eol": true,
+    "latest": "3.10.22",
+    "label": "3.10"
+   },
+   {
+    "cycle": "3.1",
+    "eol": "2012-04-09",
+    "is_eol": true,
+    "latest": "3.1.5",
+    "label": "3.1"
+   },
+   {
+    "cycle": "3.0",
+    "eol": "2009-06-27",
+    "is_eol": true,
+    "latest": "3.0.1",
+    "label": "3.0"
+   },
+   {
+    "cycle": "2.7",
+    "eol": "2020-01-01",
+    "is_eol": true,
+    "latest": "2.7.18",
+    "label": "2.7"
+   },
+   {
+    "cycle": "2.6",
+    "eol": "2013-10-29",
+    "is_eol": true,
+    "latest": "2.6.9",
+    "label": "2.6"
+   },
+   {
+    "cycle": "2.5",
+    "eol": "2011-05-26",
+    "is_eol": true,
+    "latest": "2.5.6",
+    "label": "2.5"
+   },
+   {
+    "cycle": "2.4",
+    "eol": "2008-12-19",
+    "is_eol": true,
+    "latest": "2.4.6",
+    "label": "2.4"
+   },
+   {
+    "cycle": "2.3",
+    "eol": "2008-03-11",
+    "is_eol": true,
+    "latest": "2.3.7",
+    "label": "2.3"
+   },
+   {
+    "cycle": "2.2",
+    "eol": "2003-05-30",
+    "is_eol": true,
+    "latest": "2.2.3",
+    "label": "2.2"
+   },
+   {
+    "cycle": "2.1",
+    "eol": "2002-04-09",
+    "is_eol": true,
+    "latest": "2.1.3",
+    "label": "2.1"
+   }
+  ],
+  "sqlncli": [
+   {
+    "cycle": "11",
+    "eol": "2022-07-12",
+    "is_eol": true,
+    "label": "SQL Server Native Client 11"
+   },
+   {
+    "cycle": "10",
+    "eol": "2019-07-09",
+    "is_eol": true
+   }
+  ],
+  "vcredist": [
+   {
+    "cycle": "2005",
+    "eol": "2016-04-12",
+    "is_eol": true
+   },
+   {
+    "cycle": "2008",
+    "eol": "2018-04-10",
+    "is_eol": true
+   },
+   {
+    "cycle": "2010",
+    "eol": "2020-07-14",
+    "is_eol": true
+   },
+   {
+    "cycle": "2012",
+    "eol": "2023-01-10",
+    "is_eol": true
+   },
+   {
+    "cycle": "2013",
+    "eol": "2024-04-09",
+    "is_eol": true
+   },
+   {
+    "cycle": "2015-2022",
+    "is_eol": false
+   }
+  ],
+  "windows": [
+   {
+    "cycle": "8.1",
+    "eol": "2023-01-10",
+    "is_eol": true,
+    "latest": "6.3.9600",
+    "label": "8.1"
+   },
+   {
+    "cycle": "8",
+    "eol": "2016-01-12",
+    "is_eol": true,
+    "latest": "6.2.9200",
+    "label": "8"
+   },
+   {
+    "cycle": "7-sp1",
+    "eol": "2020-01-14",
+    "is_eol": true,
+    "latest": "6.1.7601",
+    "label": "7 SP1"
+   },
+   {
+    "cycle": "6-sp2",
+    "eol": "2017-04-11",
+    "is_eol": true,
+    "latest": "6.0.6002",
+    "label": "Vista SP2"
+   },
+   {
+    "cycle": "5-sp3",
+    "eol": "2014-04-08",
+    "is_eol": true,
+    "latest": "5.1.2600",
+    "label": "XP SP3"
+   },
+   {
+    "cycle": "11-26h2-w",
+    "eol": "2028-10-10",
+    "is_eol": false,
+    "latest": "10.0.26300",
+    "label": "11 26H2 (W)"
+   },
+   {
+    "cycle": "11-26h2-e",
+    "eol": "2029-10-09",
+    "is_eol": false,
+    "latest": "10.0.26300",
+    "label": "11 26H2 (E)"
+   },
+   {
+    "cycle": "11-26h1-w",
+    "eol": "2028-03-14",
+    "is_eol": false,
+    "latest": "10.0.28000",
+    "label": "11 26H1 (W)"
+   },
+   {
+    "cycle": "11-26h1-e",
+    "eol": "2029-03-13",
+    "is_eol": false,
+    "latest": "10.0.28000",
+    "label": "11 26H1 (E)"
+   },
+   {
+    "cycle": "11-25h2-w",
+    "eol": "2027-10-12",
+    "is_eol": false,
+    "latest": "10.0.26200",
+    "label": "11 25H2 (W)"
+   },
+   {
+    "cycle": "11-25h2-e",
+    "eol": "2028-10-10",
+    "is_eol": false,
+    "latest": "10.0.26200",
+    "label": "11 25H2 (E)"
+   },
+   {
+    "cycle": "11-24h2-w",
+    "eol": "2026-10-13",
+    "is_eol": true,
+    "latest": "10.0.26100",
+    "label": "11 24H2 (W)"
+   },
+   {
+    "cycle": "11-24h2-iot-lts",
+    "eol": "2034-10-10",
+    "is_eol": false,
+    "lts": true,
+    "latest": "10.0.26100",
+    "label": "11 24H2 IoT (LTS)"
+   },
+   {
+    "cycle": "11-24h2-e-lts",
+    "eol": "2029-10-09",
+    "is_eol": false,
+    "lts": true,
+    "latest": "10.0.26100",
+    "label": "11 24H2 (E) (LTS)"
+   },
+   {
+    "cycle": "11-24h2-e",
+    "eol": "2027-10-12",
+    "is_eol": false,
+    "latest": "10.0.26100",
+    "label": "11 24H2 (E)"
+   },
+   {
+    "cycle": "11-23h2-w",
+    "eol": "2025-11-11",
+    "is_eol": true,
+    "latest": "10.0.22631",
+    "label": "11 23H2 (W)"
+   },
+   {
+    "cycle": "11-23h2-e",
+    "eol": "2026-11-10",
+    "is_eol": true,
+    "latest": "10.0.22631",
+    "label": "11 23H2 (E)"
+   },
+   {
+    "cycle": "11-22h2-w",
+    "eol": "2024-10-08",
+    "is_eol": true,
+    "latest": "10.0.22621",
+    "label": "11 22H2 (W)"
+   },
+   {
+    "cycle": "11-22h2-e",
+    "eol": "2025-10-14",
+    "is_eol": true,
+    "latest": "10.0.22621",
+    "label": "11 22H2 (E)"
+   },
+   {
+    "cycle": "11-21h2-w",
+    "eol": "2023-10-10",
+    "is_eol": true,
+    "latest": "10.0.22000",
+    "label": "11 21H2 (W)"
+   },
+   {
+    "cycle": "11-21h2-e",
+    "eol": "2024-10-08",
+    "is_eol": true,
+    "latest": "10.0.22000",
+    "label": "11 21H2 (E)"
+   },
+   {
+    "cycle": "10-22h2",
+    "eol": "2025-10-14",
+    "is_eol": true,
+    "latest": "10.0.19045",
+    "label": "10 22H2"
+   },
+   {
+    "cycle": "10-21h2-w",
+    "eol": "2023-06-13",
+    "is_eol": true,
+    "latest": "10.0.19044",
+    "label": "10 21H2 (W)"
+   },
+   {
+    "cycle": "10-21h2-iot-lts",
+    "eol": "2032-01-13",
+    "is_eol": false,
+    "lts": true,
+    "latest": "10.0.19044",
+    "label": "10 21H2 IoT (LTS)"
+   },
+   {
+    "cycle": "10-21h2-e-lts",
+    "eol": "2027-01-12",
+    "is_eol": false,
+    "lts": true,
+    "latest": "10.0.19044",
+    "label": "10 21H2 (E) (LTS)"
+   },
+   {
+    "cycle": "10-21h2-e",
+    "eol": "2024-06-11",
+    "is_eol": true,
+    "latest": "10.0.19044",
+    "label": "10 21H2 (E)"
+   },
+   {
+    "cycle": "10-21h1",
+    "eol": "2022-12-13",
+    "is_eol": true,
+    "latest": "10.0.19043",
+    "label": "10 21H1"
+   },
+   {
+    "cycle": "10-20h2-w",
+    "eol": "2022-05-10",
+    "is_eol": true,
+    "latest": "10.0.19042",
+    "label": "10 20H2 (W)"
+   },
+   {
+    "cycle": "10-20h2-e",
+    "eol": "2023-05-09",
+    "is_eol": true,
+    "latest": "10.0.19042",
+    "label": "10 20H2 (E)"
+   },
+   {
+    "cycle": "10-2004",
+    "eol": "2021-12-14",
+    "is_eol": true,
+    "latest": "10.0.19041",
+    "label": "10 2004"
+   },
+   {
+    "cycle": "10-1909-w",
+    "eol": "2021-05-11",
+    "is_eol": true,
+    "latest": "10.0.18363",
+    "label": "10 1909 (W)"
+   },
+   {
+    "cycle": "10-1909-e",
+    "eol": "2022-05-10",
+    "is_eol": true,
+    "latest": "10.0.18363",
+    "label": "10 1909 (E)"
+   },
+   {
+    "cycle": "10-1903",
+    "eol": "2020-12-08",
+    "is_eol": true,
+    "latest": "10.0.18362",
+    "label": "10 1903"
+   },
+   {
+    "cycle": "10-1809-w",
+    "eol": "2020-11-10",
+    "is_eol": true,
+    "latest": "10.0.17763",
+    "label": "10 1809 (W)"
+   },
+   {
+    "cycle": "10-1809-e-lts",
+    "eol": "2029-01-09",
+    "is_eol": false,
+    "lts": true,
+    "latest": "10.0.17763",
+    "label": "10 1809 (E) (LTS)"
+   },
+   {
+    "cycle": "10-1809-e",
+    "eol": "2021-05-11",
+    "is_eol": true,
+    "latest": "10.0.17763",
+    "label": "10 1809 (E)"
+   },
+   {
+    "cycle": "10-1803-w",
+    "eol": "2019-11-12",
+    "is_eol": true,
+    "latest": "10.0.17134",
+    "label": "10 1803 (W)"
+   },
+   {
+    "cycle": "10-1803-e",
+    "eol": "2021-05-11",
+    "is_eol": true,
+    "latest": "10.0.17134",
+    "label": "10 1803 (E)"
+   },
+   {
+    "cycle": "10-1709-w",
+    "eol": "2019-04-09",
+    "is_eol": true,
+    "latest": "10.0.16299",
+    "label": "10 1709 (W)"
+   },
+   {
+    "cycle": "10-1709-e",
+    "eol": "2020-10-13",
+    "is_eol": true,
+    "latest": "10.0.16299",
+    "label": "10 1709 (E)"
+   },
+   {
+    "cycle": "10-1703-w",
+    "eol": "2018-10-09",
+    "is_eol": true,
+    "latest": "10.0.15063",
+    "label": "10 1703 (W)"
+   },
+   {
+    "cycle": "10-1703-e",
+    "eol": "2019-10-08",
+    "is_eol": true,
+    "latest": "10.0.15063",
+    "label": "10 1703 (E)"
+   },
+   {
+    "cycle": "10-1607-w",
+    "eol": "2018-04-10",
+    "is_eol": true,
+    "latest": "10.0.14393",
+    "label": "10 1607 (W)"
+   },
+   {
+    "cycle": "10-1607-e-lts",
+    "eol": "2026-10-13",
+    "is_eol": true,
+    "lts": true,
+    "latest": "10.0.14393",
+    "label": "10 1607 (E) (LTS)"
+   },
+   {
+    "cycle": "10-1607-e",
+    "eol": "2019-04-09",
+    "is_eol": true,
+    "latest": "10.0.14393",
+    "label": "10 1607 (E)"
+   },
+   {
+    "cycle": "10-1511",
+    "eol": "2017-10-10",
+    "is_eol": true,
+    "latest": "10.0.10586",
+    "label": "10 1511"
+   },
+   {
+    "cycle": "10-1507-iot",
+    "eol": "2020-11-10",
+    "is_eol": true,
+    "latest": "10.0.10240",
+    "label": "10 1507 IOT"
+   },
+   {
+    "cycle": "10-1507-e-lts",
+    "eol": "2025-10-14",
+    "is_eol": true,
+    "lts": true,
+    "latest": "10.0.10240",
+    "label": "10 1507 (E) (LTS)"
+   },
+   {
+    "cycle": "10-1507",
+    "eol": "2017-05-09",
+    "is_eol": true,
+    "latest": "10.0.10240",
+    "label": "10 1507"
+   }
+  ],
+  "windows-server": [
+   {
+    "cycle": "23h2-ac",
+    "eol": "2026-05-12",
+    "is_eol": true,
+    "latest": "10.0.25398",
+    "label": "Windows Server 23H2 AC"
+   },
+   {
+    "cycle": "20h2-sac",
+    "eol": "2022-08-09",
+    "is_eol": true,
+    "latest": "10.0.19042",
+    "label": "Windows Server 20H2 SAC"
+   },
+   {
+    "cycle": "2025",
+    "eol": "2034-11-14",
+    "is_eol": false,
+    "lts": true,
+    "latest": "10.0.26100",
+    "label": "Windows Server 2025 (LTSC)"
+   },
+   {
+    "cycle": "2022",
+    "eol": "2031-10-14",
+    "is_eol": false,
+    "lts": true,
+    "latest": "10.0.20348",
+    "label": "Windows Server 2022 (LTSC)"
+   },
+   {
+    "cycle": "2019",
+    "eol": "2029-01-09",
+    "is_eol": false,
+    "lts": true,
+    "latest": "10.0.17763",
+    "label": "Windows Server 2019 (LTSC)"
+   },
+   {
+    "cycle": "2016",
+    "eol": "2027-01-12",
+    "is_eol": false,
+    "lts": true,
+    "latest": "10.0.14393",
+    "label": "Windows Server 2016 (LTSC)"
+   },
+   {
+    "cycle": "2012-r2",
+    "eol": "2023-10-10",
+    "is_eol": true,
+    "lts": true,
+    "latest": "6.3.9600",
+    "label": "Windows Server 2012 R2 (LTSC)"
+   },
+   {
+    "cycle": "2012",
+    "eol": "2023-10-10",
+    "is_eol": true,
+    "lts": true,
+    "latest": "6.2.9200",
+    "label": "Windows Server 2012 (LTSC)"
+   },
+   {
+    "cycle": "2008-sp2",
+    "eol": "2020-01-14",
+    "is_eol": true,
+    "lts": true,
+    "latest": "6.0.6003",
+    "label": "Windows Server 2008 SP2 (LTSC)"
+   },
+   {
+    "cycle": "2008-r2-sp1",
+    "eol": "2020-01-14",
+    "is_eol": true,
+    "lts": true,
+    "latest": "6.1.7601",
+    "label": "Windows Server 2008 R2 SP1 (LTSC)"
+   },
+   {
+    "cycle": "2004-sac",
+    "eol": "2021-12-14",
+    "is_eol": true,
+    "latest": "10.0.19041",
+    "label": "Windows Server 2004 SAC"
+   },
+   {
+    "cycle": "2003-sp2",
+    "eol": "2015-07-14",
+    "is_eol": true,
+    "lts": true,
+    "latest": "5.2.3790",
+    "label": "Windows Server 2003 SP2 (LTSC)"
+   },
+   {
+    "cycle": "2003-sp1",
+    "eol": "2009-04-14",
+    "is_eol": true,
+    "latest": "5.2.3790",
+    "label": "Windows Server 2003 SP1"
+   },
+   {
+    "cycle": "2003",
+    "eol": "2007-04-10",
+    "is_eol": true,
+    "lts": true,
+    "latest": "5.2.3790",
+    "label": "Windows Server 2003 (LTSC)"
+   },
+   {
+    "cycle": "2000",
+    "eol": "2010-07-13",
+    "is_eol": true,
+    "lts": true,
+    "latest": "5.0.2195",
+    "label": "Windows Server 2000 (LTSC)"
+   },
+   {
+    "cycle": "1909-sac",
+    "eol": "2021-05-11",
+    "is_eol": true,
+    "latest": "10.0.18363",
+    "label": "Windows Server 1909 SAC"
+   },
+   {
+    "cycle": "1903-sac",
+    "eol": "2020-12-08",
+    "is_eol": true,
+    "latest": "10.0.18362",
+    "label": "Windows Server 1903 SAC"
+   },
+   {
+    "cycle": "1809-sac",
+    "eol": "2020-11-10",
+    "is_eol": true,
+    "latest": "10.0.17763",
+    "label": "Windows Server 1809 SAC"
+   },
+   {
+    "cycle": "1803-sac",
+    "eol": "2019-11-12",
+    "is_eol": true,
+    "latest": "10.0.17134",
+    "label": "Windows Server 1803 SAC"
+   },
+   {
+    "cycle": "1709-sac",
+    "eol": "2019-04-09",
+    "is_eol": true,
+    "latest": "10.0.16299",
+    "label": "Windows Server 1709 SAC"
+   }
+  ]
+ }
+}
