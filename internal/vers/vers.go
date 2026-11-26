@@ -11,6 +11,9 @@ import (
 func Parts(v string) []int {
 	var out []int
 	cur, in := 0, false
+	if i := strings.IndexByte(v, '+'); i > 0 {
+		v = v[:i] // métadonnées de build (semver) ignorées
+	}
 	for _, r := range v {
 		if unicode.IsDigit(r) {
 			cur = cur*10 + int(r-'0')
