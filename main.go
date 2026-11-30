@@ -12,12 +12,19 @@ import (
 	"github.com/wailsapp/wails/v2/pkg/options/windows"
 
 	"github.com/maxb1906/releve/internal/cli"
+	"github.com/maxb1906/releve/internal/suitemode"
+	"github.com/maxb1906/socle/suite"
 )
 
 //go:embed all:frontend/dist
 var assets embed.FS
 
 func main() {
+	// Mode suite (console Géomètre) : jamais d'interface ; les événements vont
+	// dans les poignées héritées, sans rattachement à une console.
+	if suite.IsSuiteCommand(os.Args[1:]) {
+		os.Exit(suite.Main(os.Args[2:], suitemode.Tool{}, os.Stdout, os.Stderr))
+	}
 	if len(os.Args) > 1 {
 		cli.AttachParentConsole()
 		os.Exit(cli.Run(os.Args[1:]))

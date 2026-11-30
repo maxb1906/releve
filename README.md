@@ -167,6 +167,10 @@ Dépendances Go directes : `golang.org/x/sys`, `go-ole`, `klauspost/compress` et
 - Le chiffrement est propre à Relevé, en attendant le module de Scellé.
 - Le binaire n'est pas signé : signez-le (Authenticode) avant diffusion pour limiter les faux positifs antivirus.
 
+## Mode suite (console Géomètre)
+
+`releve suite info --json` et `releve suite run --profile <id> --out <dossier> --data <dossier>` implémentent le [contrat suite v1](https://github.com/maxb1906/socle/blob/main/CONTRACT.md) : aucune fenêtre, événements NDJSON sur la sortie standard, rapports natifs et `result.json` dans `--out`, codes de sortie 0 à 4. C'est ainsi que la console [Géomètre](https://github.com/maxb1906/geometre) pilote l'outil, en local ou à distance. La conformité est vérifiée en CI par le kit du socle.
+
 ## Licence
 
 [GPL-3.0](LICENSE).
