@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"releve/internal/demo"
-	"releve/internal/diff"
-	"releve/internal/fleet"
+	"github.com/maxb1906/releve/internal/demo"
+	"github.com/maxb1906/releve/internal/diff"
+	"github.com/maxb1906/releve/internal/fleet"
 )
 
 var now = time.Date(2026, 11, 26, 12, 0, 0, 0, time.UTC)

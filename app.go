@@ -14,17 +14,17 @@ import (
 
 	wruntime "github.com/wailsapp/wails/v2/pkg/runtime"
 
-	"releve/internal/alerts"
-	"releve/internal/collect"
-	"releve/internal/collect/all"
-	"releve/internal/demo"
-	"releve/internal/diff"
-	"releve/internal/eol"
-	"releve/internal/fleet"
-	"releve/internal/focus"
-	"releve/internal/report"
-	"releve/internal/snapshot"
-	"releve/internal/version"
+	"github.com/maxb1906/releve/internal/alerts"
+	"github.com/maxb1906/releve/internal/collect"
+	"github.com/maxb1906/releve/internal/collect/all"
+	"github.com/maxb1906/releve/internal/demo"
+	"github.com/maxb1906/releve/internal/diff"
+	"github.com/maxb1906/releve/internal/eol"
+	"github.com/maxb1906/releve/internal/fleet"
+	"github.com/maxb1906/releve/internal/focus"
+	"github.com/maxb1906/releve/internal/report"
+	"github.com/maxb1906/releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/version"
 )
 
 // App expose au frontend les fonctions de Relevé.

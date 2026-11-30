@@ -10,10 +10,10 @@ import (
 	"strings"
 	"time"
 
-	"releve/internal/alerts"
-	"releve/internal/diff"
-	"releve/internal/snapshot"
-	"releve/internal/vers"
+	"github.com/maxb1906/releve/internal/alerts"
+	"github.com/maxb1906/releve/internal/diff"
+	"github.com/maxb1906/releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/vers"
 )
 
 // Machine résume un poste du parc.

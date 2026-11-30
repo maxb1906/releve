@@ -5,7 +5,7 @@ package dlls
 import (
 	"time"
 
-	"releve/internal/collect"
+	"github.com/maxb1906/releve/internal/collect"
 )
 
 // Collector relève les DLL clés.

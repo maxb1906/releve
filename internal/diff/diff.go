@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"releve/internal/snapshot"
-	"releve/internal/vers"
+	"github.com/maxb1906/releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/vers"
 )
 
 // Types d'écart.

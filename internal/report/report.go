@@ -14,12 +14,12 @@ import (
 	"strings"
 	"time"
 
-	"releve/internal/alerts"
-	"releve/internal/diff"
-	"releve/internal/eol"
-	"releve/internal/fleet"
-	"releve/internal/snapshot"
-	"releve/internal/version"
+	"github.com/maxb1906/releve/internal/alerts"
+	"github.com/maxb1906/releve/internal/diff"
+	"github.com/maxb1906/releve/internal/eol"
+	"github.com/maxb1906/releve/internal/fleet"
+	"github.com/maxb1906/releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/version"
 )
 
 //go:embed assets/report.html assets/report.css assets/report.js

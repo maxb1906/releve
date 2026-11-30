@@ -10,11 +10,11 @@ import (
 	"os"
 	"time"
 
-	"releve/internal/alerts"
-	"releve/internal/demo"
-	"releve/internal/diff"
-	"releve/internal/fleet"
-	"releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/alerts"
+	"github.com/maxb1906/releve/internal/demo"
+	"github.com/maxb1906/releve/internal/diff"
+	"github.com/maxb1906/releve/internal/fleet"
+	"github.com/maxb1906/releve/internal/snapshot"
 )
 
 func main() {

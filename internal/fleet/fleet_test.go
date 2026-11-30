@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"releve/internal/demo"
-	"releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/demo"
+	"github.com/maxb1906/releve/internal/snapshot"
 )
 
 func TestBuild(t *testing.T) {

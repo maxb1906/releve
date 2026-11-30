@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"releve/internal/pefile"
-	"releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/pefile"
+	"github.com/maxb1906/releve/internal/snapshot"
 )
 
 type fakeFS struct {

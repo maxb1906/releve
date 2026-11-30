@@ -9,7 +9,7 @@ import (
 
 	"golang.org/x/sys/windows"
 
-	"releve/internal/pefile"
+	"github.com/maxb1906/releve/internal/pefile"
 )
 
 // IsElevated indique si le processus tourne avec un jeton administrateur.

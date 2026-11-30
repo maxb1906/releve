@@ -9,10 +9,10 @@ import (
 	"path/filepath"
 	"strings"
 
-	"releve/internal/collect"
-	"releve/internal/pefile"
-	"releve/internal/snapshot"
-	"releve/internal/winutil"
+	"github.com/maxb1906/releve/internal/collect"
+	"github.com/maxb1906/releve/internal/pefile"
+	"github.com/maxb1906/releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/winutil"
 )
 
 const (

@@ -6,9 +6,9 @@ import (
 	"context"
 	"strings"
 
-	"releve/internal/collect"
-	"releve/internal/snapshot"
-	"releve/internal/winutil"
+	"github.com/maxb1906/releve/internal/collect"
+	"github.com/maxb1906/releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/winutil"
 )
 
 func keyAttrs(attrs map[string]string, full string, opts *collect.Options) {

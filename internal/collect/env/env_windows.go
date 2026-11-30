@@ -13,9 +13,9 @@ import (
 
 	"golang.org/x/sys/windows/registry"
 
-	"releve/internal/collect"
-	"releve/internal/snapshot"
-	"releve/internal/winutil"
+	"github.com/maxb1906/releve/internal/collect"
+	"github.com/maxb1906/releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/winutil"
 )
 
 type acc struct{ out []collect.Entity }

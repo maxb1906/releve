@@ -2,17 +2,17 @@
 package all
 
 import (
-	"releve/internal/collect"
-	"releve/internal/collect/certs"
-	"releve/internal/collect/dlls"
-	"releve/internal/collect/drivers"
-	"releve/internal/collect/env"
-	"releve/internal/collect/firewall"
-	"releve/internal/collect/licenses"
-	"releve/internal/collect/runtimes"
-	"releve/internal/collect/services"
-	"releve/internal/collect/software"
-	"releve/internal/focus"
+	"github.com/maxb1906/releve/internal/collect"
+	"github.com/maxb1906/releve/internal/collect/certs"
+	"github.com/maxb1906/releve/internal/collect/dlls"
+	"github.com/maxb1906/releve/internal/collect/drivers"
+	"github.com/maxb1906/releve/internal/collect/env"
+	"github.com/maxb1906/releve/internal/collect/firewall"
+	"github.com/maxb1906/releve/internal/collect/licenses"
+	"github.com/maxb1906/releve/internal/collect/runtimes"
+	"github.com/maxb1906/releve/internal/collect/services"
+	"github.com/maxb1906/releve/internal/collect/software"
+	"github.com/maxb1906/releve/internal/focus"
 )
 
 // Collectors renvoie tous les collecteurs disponibles.

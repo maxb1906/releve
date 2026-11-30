@@ -3,8 +3,8 @@ package diff
 import (
 	"testing"
 
-	"releve/internal/demo"
-	"releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/demo"
+	"github.com/maxb1906/releve/internal/snapshot"
 )
 
 func find(r *Result, cat, name string) *Change {

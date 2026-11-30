@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"releve/internal/collect"
-	"releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/collect"
+	"github.com/maxb1906/releve/internal/snapshot"
 )
 
 // Collector relève les magasins de certificats.

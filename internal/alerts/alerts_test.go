@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"releve/internal/demo"
+	"github.com/maxb1906/releve/internal/demo"
 )
 
 func TestDemoAlerts(t *testing.T) {

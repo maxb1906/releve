@@ -127,6 +127,7 @@ La table `internal/eol/data.json` est **embarquée au build** à partir d'endofl
 ```bash
 go test ./...                                   # tous les tests (Linux ou Windows)
 wails build -platform windows/amd64 -tags webkit2_41
+make build-all                                  # dist/releve-windows-{amd64,arm64}.exe (go build, sans le CLI Wails)
 scripts/build.sh 1.0.0                          # tests + zips amd64/arm64 + SHA256SUMS dans dist/
 EOL=1 scripts/build.sh 1.0.0                    # idem, en régénérant la table des fins de vie
 cd frontend && npm run dev                      # aperçu navigateur avec jeu de démonstration

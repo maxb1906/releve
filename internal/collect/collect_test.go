@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/snapshot"
 )
 
 type fake struct {

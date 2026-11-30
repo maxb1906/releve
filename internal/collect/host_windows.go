@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"strings"
 
-	"releve/internal/snapshot"
-	"releve/internal/winutil"
+	"github.com/maxb1906/releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/winutil"
 )
 
 func init() { HostInfoFunc = windowsHost }

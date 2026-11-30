@@ -6,7 +6,7 @@ import (
 	"os"
 	"strings"
 
-	"releve/internal/pefile"
+	"github.com/maxb1906/releve/internal/pefile"
 )
 
 const sysEnvPath = `SYSTEM\CurrentControlSet\Control\Session Manager\Environment`

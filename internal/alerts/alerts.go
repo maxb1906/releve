@@ -10,9 +10,9 @@ import (
 	"strings"
 	"time"
 
-	"releve/internal/eol"
-	"releve/internal/snapshot"
-	"releve/internal/vers"
+	"github.com/maxb1906/releve/internal/eol"
+	"github.com/maxb1906/releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/vers"
 )
 
 // Gravités.

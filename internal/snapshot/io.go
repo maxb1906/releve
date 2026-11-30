@@ -10,7 +10,7 @@ import (
 
 	"github.com/klauspost/compress/zstd"
 
-	"releve/internal/crypt"
+	"github.com/maxb1906/releve/internal/crypt"
 )
 
 // Extension est l'extension des fichiers de relevé.

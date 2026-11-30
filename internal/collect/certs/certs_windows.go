@@ -10,8 +10,8 @@ import (
 
 	"golang.org/x/sys/windows"
 
-	"releve/internal/collect"
-	"releve/internal/winutil"
+	"github.com/maxb1906/releve/internal/collect"
+	"github.com/maxb1906/releve/internal/winutil"
 )
 
 var (

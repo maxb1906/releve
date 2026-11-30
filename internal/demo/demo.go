@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"time"
 
-	"releve/internal/snapshot"
-	"releve/internal/version"
+	"github.com/maxb1906/releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/version"
 )
 
 type builder struct{ s *snapshot.Snapshot }

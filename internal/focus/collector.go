@@ -5,7 +5,7 @@ import (
 	"os"
 	"time"
 
-	"releve/internal/collect"
+	"github.com/maxb1906/releve/internal/collect"
 )
 
 // Collector analyse les exécutables passés en option (--focus) et range le résultat

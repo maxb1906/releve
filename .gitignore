@@ -3,3 +3,8 @@ node_modules
 frontend/dist
 dist
 frontend/package.json.md5
+
+# Ressources Windows générées (tools/winres)
+rsrc_windows_*.syso
+/dist-goreleaser/
+/releve

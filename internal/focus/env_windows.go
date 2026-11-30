@@ -5,7 +5,7 @@ package focus
 import (
 	"strings"
 
-	"releve/internal/winutil"
+	"github.com/maxb1906/releve/internal/winutil"
 )
 
 // LocalEnv décrit la machine courante pour la simulation.

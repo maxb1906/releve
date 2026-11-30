@@ -5,7 +5,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 VERSION="${1:-1.0.0}"
-LDFLAGS="-X releve/internal/version.Version=${VERSION}"
+LDFLAGS="-X github.com/maxb1906/releve/internal/version.Version=${VERSION}"
 
 if [[ "${EOL:-0}" == "1" ]]; then
   go run ./tools/eolgen -o internal/eol/data.json

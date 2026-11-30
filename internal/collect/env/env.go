@@ -6,7 +6,7 @@ package env
 import (
 	"strings"
 
-	"releve/internal/collect"
+	"github.com/maxb1906/releve/internal/collect"
 )
 
 // Collector relève l'environnement.

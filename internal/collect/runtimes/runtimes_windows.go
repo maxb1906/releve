@@ -12,12 +12,12 @@ import (
 
 	"golang.org/x/sys/windows/registry"
 
-	"releve/internal/collect"
-	"releve/internal/collect/software"
-	"releve/internal/pefile"
-	"releve/internal/snapshot"
-	"releve/internal/vers"
-	"releve/internal/winutil"
+	"github.com/maxb1906/releve/internal/collect"
+	"github.com/maxb1906/releve/internal/collect/software"
+	"github.com/maxb1906/releve/internal/pefile"
+	"github.com/maxb1906/releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/vers"
+	"github.com/maxb1906/releve/internal/winutil"
 )
 
 type acc struct {

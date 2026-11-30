@@ -11,7 +11,7 @@ import (
 	"github.com/wailsapp/wails/v2/pkg/options/assetserver"
 	"github.com/wailsapp/wails/v2/pkg/options/windows"
 
-	"releve/internal/cli"
+	"github.com/maxb1906/releve/internal/cli"
 )
 
 //go:embed all:frontend/dist

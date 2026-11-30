@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"releve/internal/vers"
+	"github.com/maxb1906/releve/internal/vers"
 )
 
 //go:embed data.json

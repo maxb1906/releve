@@ -14,10 +14,10 @@ import (
 	"sort"
 	"strings"
 
-	"releve/internal/pefile"
-	"releve/internal/snapshot"
-	"releve/internal/vers"
-	"releve/internal/winutil"
+	"github.com/maxb1906/releve/internal/pefile"
+	"github.com/maxb1906/releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/vers"
+	"github.com/maxb1906/releve/internal/winutil"
 )
 
 // FS abstrait le système de fichiers (réel sous Windows, simulé dans les tests).

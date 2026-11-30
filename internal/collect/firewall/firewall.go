@@ -5,7 +5,7 @@ import (
 	"strings"
 	"time"
 
-	"releve/internal/collect"
+	"github.com/maxb1906/releve/internal/collect"
 )
 
 // Collector relève le pare-feu.

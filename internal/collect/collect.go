@@ -13,8 +13,8 @@ import (
 	"sync"
 	"time"
 
-	"releve/internal/snapshot"
-	"releve/internal/version"
+	"github.com/maxb1906/releve/internal/snapshot"
+	"github.com/maxb1906/releve/internal/version"
 )
 
 // Entity et Warning sont réexportés pour alléger l'écriture des collecteurs.
