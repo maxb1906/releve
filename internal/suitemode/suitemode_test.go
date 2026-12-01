@@ -6,7 +6,7 @@ import (
 
 	"github.com/maxb1906/releve/internal/alerts"
 	"github.com/maxb1906/releve/internal/snapshot"
-	"github.com/maxb1906/socle/suite"
+	"github.com/maxb1906/socle/v2/suite"
 )
 
 func TestResultFromAlerts(t *testing.T) {
@@ -26,5 +26,13 @@ func TestResultFromAlerts(t *testing.T) {
 	}
 	if r.Host.Name != "PC-01" {
 		t.Error(r.Host)
+	}
+}
+
+func TestRuleLabelsNL(t *testing.T) {
+	for k := range ruleEN {
+		if ruleNL[k] == "" {
+			t.Errorf("règle %q sans libellé néerlandais", k)
+		}
 	}
 }

@@ -104,16 +104,16 @@ func Run(args []string) int {
 		fmt.Fprintf(Stdout, usage, version.Version, strings.Join(all.Names(), ", "))
 	default:
 		fmt.Fprintf(Stderr, "commande inconnue : %s (releve help)\n", cmd)
-		return 2
+		return 7
 	}
 	if err != nil {
 		var ue usageError
 		if errors.As(err, &ue) {
 			fmt.Fprintln(Stderr, "erreur :", err)
-			return 2
+			return 7 // mauvaise utilisation (contrat v2)
 		}
 		fmt.Fprintln(Stderr, "erreur :", err)
-		return 1
+		return 3 // erreur d'exécution (contrat v2)
 	}
 	return 0
 }

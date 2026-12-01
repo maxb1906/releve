@@ -44,10 +44,10 @@ func TestEndToEnd(t *testing.T) {
 	if code, out := run(t, "alerts", b); code != 0 || !strings.Contains(out, "CRITIQUE") {
 		t.Fatal(out)
 	}
-	if code, _ := run(t, "inconnue"); code != 2 {
+	if code, _ := run(t, "inconnue"); code != 7 {
 		t.Fatal("code de sortie")
 	}
-	if code, out := run(t, "snapshot", "--include-keys"); code != 2 {
+	if code, out := run(t, "snapshot", "--include-keys"); code != 7 {
 		t.Fatal("--include-keys sans mot de passe accepté", out)
 	}
 }
@@ -62,7 +62,7 @@ func TestSnapshotStub(t *testing.T) {
 	if len(files) != 1 {
 		t.Fatal("fichier non écrit")
 	}
-	if code, out := run(t, "report", files[0], "--format", "json", "-o", filepath.Join(dir, "x.json")); code != 1 || !strings.Contains(out, "chiffré") {
+	if code, out := run(t, "report", files[0], "--format", "json", "-o", filepath.Join(dir, "x.json")); code != 3 || !strings.Contains(out, "chiffré") {
 		t.Fatal("relevé chiffré lu sans mot de passe", out)
 	}
 }

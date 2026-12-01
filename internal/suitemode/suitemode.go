@@ -14,7 +14,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/maxb1906/socle/suite"
+	"github.com/maxb1906/socle/v2/suite"
 
 	"github.com/maxb1906/releve/internal/alerts"
 	"github.com/maxb1906/releve/internal/collect"
@@ -33,13 +33,13 @@ func (Tool) Manifest() suite.Manifest {
 		Tool: "releve", Version: version.Version, Domain: "applicatif", Scope: suite.ScopeMachine,
 		Profiles: []suite.Profile{{
 			ID:        "rapide",
-			Label:     suite.T("Inventaire applicatif (snapshot)", "Application inventory (snapshot)"),
+			Label:     suite.T3("Inventaire applicatif (snapshot)", "Applicatie-inventaris (opname)", "Application inventory (snapshot)"),
 			Admin:     suite.AdminRecommended,
 			Remote:    true,
 			DurationS: 60,
 			// timeout : délai par collecteur ; skip : collecteurs à ignorer.
 			Params:    map[string]any{"timeout": "60s", "skip": ""},
-			Footprint: suite.T("Lecture seule (registre, WMI, fichiers) ; aucun accès réseau.", "Read-only (registry, WMI, files); no network access."),
+			Footprint: suite.T3("Lecture seule (registre, WMI, fichiers) ; aucun accès réseau.", "Alleen lezen (register, WMI, bestanden); geen netwerktoegang.", "Read-only (registry, WMI, files); no network access."),
 		}},
 		Outputs: []string{"releve", "html"},
 	}
@@ -49,7 +49,7 @@ var unsafeName = regexp.MustCompile(`[^A-Za-z0-9._-]+`)
 
 // Run implémente suite.Tool.
 func (Tool) Run(ctx context.Context, req *suite.Request, em *suite.Emitter) (*suite.Result, error) {
-	em.Phase("collect", suite.T("Collecte", "Collection"))
+	em.Phase("collect", suite.T3("Collecte", "Verzameling", "Collection"))
 	opts := &collect.Options{Timeout: req.ParamDuration("timeout", 60*time.Second), Skip: req.ParamList("skip")}
 	snap := collect.Run(ctx, all.Collectors(), opts, func(name string, done, total int, run snapshot.CollectorRun) {
 		em.Log(suite.LevelInfo, fmt.Sprintf("%s: %s (%d)", name, run.Status, run.Entities))
@@ -57,7 +57,7 @@ func (Tool) Run(ctx context.Context, req *suite.Request, em *suite.Emitter) (*su
 			em.Progress(90 * done / total)
 		}
 	})
-	em.Phase("write", suite.T("Écriture du relevé et de l'inventaire", "Writing the snapshot and the inventory"))
+	em.Phase("write", suite.T3("Écriture du relevé et de l'inventaire", "Opname en inventaris schrijven", "Writing the snapshot and the inventory"))
 	base := strings.Trim(unsafeName.ReplaceAllString(snap.Name(), "_"), "._") + "_" + snap.CreatedAt.Local().Format("20060102-1504")
 	if err := snapshot.WriteFile(filepath.Join(req.Out, base+snapshot.Extension), snap, ""); err != nil {
 		return nil, err
@@ -107,10 +107,40 @@ var ruleEN = map[string]string{
 	"uac":                   "UAC",
 }
 
-// english rend un titre d'alerte en anglais : libellé de la règle et objet
-// (partie après « : ») ; sinon le titre français entre parenthèses.
-func english(a alerts.Alert) string {
-	label, ok := ruleEN[a.Rule]
+// ruleNL donne le libellé néerlandais des règles d'alerte (contrat v2).
+var ruleNL = map[string]string{
+	"dll-injection":         "Actieve DLL-injectie",
+	"license-not-activated": "Product niet geactiveerd",
+	"focus-missing":         "DLL niet gevonden",
+	"focus-arch":            "Onverenigbare architectuur",
+	"focus-shadowed":        "Overschaduwde DLL",
+	"java-duplicates":       "Meerdere Java-installaties",
+	"collector":             "Onvolledige verzamelaar",
+	"degraded":              "Opname zonder beheerdersrechten",
+	"cert-expired":          "Vervallen certificaat",
+	"cert-expiring":         "Certificaat vervalt binnenkort",
+	"cert-sha1":             "SHA-1-handtekening",
+	"cert-root-added":       "Basiscertificaat toegevoegd buiten het Microsoft-programma",
+	"eol":                   "Einde ondersteuning",
+	"eol-soon":              "Einde ondersteuning binnenkort",
+	"odbc-missing":          "ODBC-stuurprogramma gedeclareerd maar bestand ontbreekt",
+	"oledb-missing":         "OLE DB-provider gedeclareerd maar DLL ontbreekt",
+	"java-path":             "Meerdere java.exe in het PATH",
+	"path-missing":          "PATH-item bestaat niet",
+	"path-duplicate":        "Dubbel PATH-item",
+	"path-quoted":           "PATH-item tussen aanhalingstekens",
+	"tls12-disabled":        "TLS 1.2 uitgeschakeld",
+	"tls-legacy":            "Verouderde TLS expliciet ingeschakeld",
+	"dotnet-strongcrypto":   ".NET sterke cryptografie niet afgedwongen",
+	"utf8-beta":             "Bèta-optie \"UTF-8 voor Unicode\" ingeschakeld",
+	"uac":                   "UAC",
+}
+
+// translated rend un titre d'alerte dans une autre langue : libellé de la
+// règle et objet (partie après « : ») ; sinon le titre français entre
+// parenthèses.
+func translated(a alerts.Alert, labels map[string]string) string {
+	label, ok := labels[a.Rule]
 	if !ok {
 		return a.Title
 	}
@@ -119,6 +149,10 @@ func english(a alerts.Alert) string {
 	}
 	return label + " (" + a.Title + ")"
 }
+
+// english rend un titre d'alerte en anglais : libellé de la règle et objet
+// (partie après « : ») ; sinon le titre français entre parenthèses.
+func english(a alerts.Alert) string { return translated(a, ruleEN) }
 
 func severity(s string) suite.Severity {
 	switch s {
@@ -139,9 +173,9 @@ func result(snap *snapshot.Snapshot, al []alerts.Alert, html string, em *suite.E
 		sev := severity(a.Severity)
 		res.Counts.Add(sev)
 		f := suite.Finding{ID: fmt.Sprintf("REL-%s-%03d", strings.ToUpper(a.Rule), i+1), Severity: sev, TitleKey: "alert." + a.Rule,
-			Title: suite.T(a.Title, english(a)), Ref: html}
+			Title: suite.T3(a.Title, translated(a, ruleNL), english(a)), Ref: html}
 		if a.Detail != "" {
-			f.Hint = suite.T(a.Detail, a.Detail)
+			f.Hint = suite.T3(a.Detail, a.Detail, a.Detail)
 		}
 		if a.EntityKey != "" {
 			f.Params = map[string]string{"entity": a.EntityKey, "category": a.Category}
@@ -150,18 +184,20 @@ func result(snap *snapshot.Snapshot, al []alerts.Alert, html string, em *suite.E
 		em.Finding(f)
 	}
 	c := alerts.Count(al)
-	res.Summary = suite.T(
+	res.Summary = suite.T3(
 		fmt.Sprintf("Relevé de %s : %d éléments inventoriés. Alertes : %d critique(s), %d avertissement(s).", snap.Name(), len(snap.Entities), c[alerts.Critical], c[alerts.Warning]),
+		fmt.Sprintf("Opname van %s: %d elementen geïnventariseerd. Waarschuwingen: %d kritiek, %d waarschuwing(en).", snap.Name(), len(snap.Entities), c[alerts.Critical], c[alerts.Warning]),
 		fmt.Sprintf("Snapshot of %s: %d items inventoried. Alerts: %d critical, %d warning(s).", snap.Name(), len(snap.Entities), c[alerts.Critical], c[alerts.Warning]))
 	if snap.Degraded {
-		res.Gaps = append(res.Gaps, suite.Gap{Reason: suite.GapNotAdmin, Impact: suite.T(
+		res.Gaps = append(res.Gaps, suite.Gap{Reason: suite.GapNotAdmin, Impact: suite.T3(
 			"Relevé sans droits administrateur : pilotes, clés privées LocalMachine et autres profils peuvent être incomplets.",
+			"Opname zonder beheerdersrechten: stuurprogramma's, private sleutels van LocalMachine en andere profielen kunnen onvolledig zijn.",
 			"Snapshot without administrator rights: drivers, LocalMachine private keys and other profiles may be incomplete.")})
 	}
 	for _, r := range snap.Collectors {
 		if r.Status != "ok" && r.Error != "" {
-			res.Gaps = append(res.Gaps, suite.Gap{Reason: suite.GapUnavailable, Impact: suite.T(
-				"Collecteur "+r.Name+" incomplet : "+r.Error, "Collector "+r.Name+" incomplete: "+r.Error)})
+			res.Gaps = append(res.Gaps, suite.Gap{Reason: suite.GapUnavailable, Impact: suite.T3(
+				"Collecteur "+r.Name+" incomplet : "+r.Error, "Verzamelaar "+r.Name+" onvolledig: "+r.Error, "Collector "+r.Name+" incomplete: "+r.Error)})
 		}
 	}
 	return res

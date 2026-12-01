@@ -13,7 +13,7 @@ import (
 
 	"github.com/maxb1906/releve/internal/cli"
 	"github.com/maxb1906/releve/internal/suitemode"
-	"github.com/maxb1906/socle/suite"
+	"github.com/maxb1906/socle/v2/suite"
 )
 
 //go:embed all:frontend/dist
