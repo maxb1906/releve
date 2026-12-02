@@ -1,5 +1,9 @@
 # Relevé
 
+**Français** · [English](README.en.md)
+
+> **Suite [Géomètre](https://github.com/maxb1906/geometre)** — suite d'audit — réseau, sécurité Windows, Active Directory, applicatif, stockage. Piloté par la console `geometre.exe` (profils « Bilan poste », « Comparaison » ; sa collecte alimente aussi Équerre et Presse) ; reste utilisable seul. Contrat commun des suites : [socle v2](https://github.com/maxb1906/socle/blob/main/CONTRACT.md).
+
 **Inventaire applicatif et diff d'environnement Windows** : un exécutable portable, sans installation ni agent, qui travaille **en lecture seule** et **sans aucun accès réseau**.
 
 - **relève** une machine en quelques secondes : logiciels, runtimes, certificats, licences, environnement, DLL, pilotes, pare-feu, services ;
