@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { t, lang, setLang, type Lang } from './lib/i18n.svelte'
+  const langs: Lang[] = ['fr', 'nl', 'en']
   import { onMount } from 'svelte'
   import { api, isWails } from './lib/api'
   import { app, refresh, toast, type View } from './lib/state.svelte'
@@ -47,11 +49,11 @@
 
 <div class="shell">
   <aside>
-    <div class="brand"><span class="logo">R</span><div><b>Relevé</b><small>{app.info?.version ?? ''}</small></div></div>
+    <div class="brand"><span class="logo">R</span><div><b>{t('Relevé')}</b><small>{app.info?.version ?? ''}</small></div></div>
     <nav>
       {#each nav as n}
         <button class:active={app.view === n.id} onclick={() => (app.view = n.id)}>
-          <span class="ic">{n.icon}</span>{n.label}
+          <span class="ic">{n.icon}</span>{t(n.label)}
           {#if n.id === 'alerts' && alertsTotal > 0}<span class="count">{alertsTotal}</span>{/if}
         </button>
       {/each}
@@ -60,13 +62,14 @@
       {#if app.info}
         <div class="host" title={app.info.host.os_name}>{app.info.host.hostname}</div>
         {#if app.info.can_collect && !app.info.host.elevated}
-          <button class="elev" onclick={elevate} title="Relancer avec les droits administrateur (UAC)">Mode standard · élever</button>
+          <button class="elev" onclick={elevate} title={t('Relancer avec les droits administrateur (UAC)')}>{t('Mode standard · élever')}</button>
         {:else if app.info.host.elevated}
-          <div class="admin">Administrateur</div>
+          <div class="admin">{t('Administrateur')}</div>
         {/if}
       {/if}
-      {#if !isWails}<div class="admin">Aperçu navigateur (démo)</div>{/if}
-      <div class="ro">Lecture seule · sans réseau</div>
+      {#if !isWails}<div class="admin">{t('Aperçu navigateur (démo)')}</div>{/if}
+      <div class="langs" role="group" aria-label="Langue / Taal / Language">{#each langs as l}<button class:sel={lang() === l} onclick={() => setLang(l)}>{l.toUpperCase()}</button>{/each}</div>
+      <div class="ro">{t('Lecture seule · sans réseau')}</div>
     </div>
   </aside>
   <main>
@@ -84,6 +87,9 @@
 {#if app.password}<PasswordDialog />{/if}
 
 <style>
+  .langs { display: flex; gap: 4px; margin: 6px 0; }
+  .langs button { background: none; border: 1px solid var(--side-active); color: var(--side-ink); padding: 1px 7px; font-size: 11px; border-radius: 4px; }
+  .langs button.sel { background: var(--side-active); color: #fff; }
   .shell { display: grid; grid-template-columns: 210px 1fr; height: 100vh; }
   aside { background: var(--side); color: var(--side-ink); display: flex; flex-direction: column; padding: 14px 10px; }
   .brand { display: flex; gap: 10px; align-items: center; padding: 4px 8px 18px; }

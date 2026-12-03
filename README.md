@@ -1,6 +1,6 @@
 # Relevé
 
-**Français** · [English](README.en.md)
+**Français** · [English](README.en.md) · [Nederlands](README.nl.md)
 
 > **Suite [Géomètre](https://github.com/maxb1906/geometre)** — suite d'audit — réseau, sécurité Windows, Active Directory, applicatif, stockage. Piloté par la console `geometre.exe` (profils « Bilan poste », « Comparaison » ; sa collecte alimente aussi Équerre et Presse) ; reste utilisable seul. Contrat commun des suites : [socle v2](https://github.com/maxb1906/socle/blob/main/CONTRACT.md).
 
@@ -17,6 +17,10 @@ Cibles : Windows 10/11 et Server 2019/2022, en amd64 et arm64. Cadrage complet :
 ## Utilisation
 
 Un seul binaire, `releve.exe` : **sans argument**, il ouvre l'interface graphique ; **avec des arguments**, il fonctionne en ligne de commande.
+
+Interface en **français, néerlandais et anglais** (boutons FR / NL / EN dans la barre latérale ; langue de Windows par
+défaut, choix mémorisé). Les messages produits par la collecte (alertes, avertissements) et les exports restent en
+français ; `result.json` du mode suite est en FR/NL/EN.
 
 ### Interface graphique
 

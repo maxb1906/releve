@@ -1,6 +1,6 @@
 # Relevé
 
-[Français](README.md) · **English** · [GPL-3.0](LICENSE)
+[Français](README.md) · **English** · [Nederlands](README.nl.md) · [GPL-3.0](LICENSE)
 
 > **[Géomètre](https://github.com/maxb1906/geometre) suite** — audit suite — network, Windows security, Active Directory, applications, storage. Driven by the `geometre.exe` console (“Workstation assessment”, “Comparison” profiles); its collection also feeds Équerre and Presse; still usable on its own. Common suite contract: [socle v2](https://github.com/maxb1906/socle/blob/main/CONTRACT.md).
 

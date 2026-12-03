@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../lib/i18n.svelte'
   import { api, type alerts } from '../lib/api'
   import { app, toast } from '../lib/state.svelte'
   import { catLabel, sevLabel } from '../lib/labels'
@@ -24,30 +25,30 @@
 </script>
 
 {#if !app.snaps.length}
-  <div class="panel empty">Aucun relevé chargé.</div>
+  <div class="panel empty">{t('Aucun relevé chargé.')}</div>
 {:else}
-  <div class="toolbar"><h1 style="margin:0">Alertes</h1><SnapPicker bind:value={app.current} /></div>
+  <div class="toolbar"><h1 style="margin:0">{t('Alertes')}</h1><SnapPicker bind:value={app.current} /></div>
   <div class="cards">
-    <button class="card" class:sel={filter === ''} onclick={() => (filter = '')}><b>{list.length}</b><span>toutes</span></button>
-    <button class="card" class:sel={filter === 'critical'} onclick={() => (filter = 'critical')}><b style="color:var(--rem)">{counts.critical}</b><span>critiques</span></button>
-    <button class="card" class:sel={filter === 'warning'} onclick={() => (filter = 'warning')}><b style="color:var(--mod)">{counts.warning}</b><span>avertissements</span></button>
-    <button class="card" class:sel={filter === 'info'} onclick={() => (filter = 'info')}><b>{counts.info}</b><span>informations</span></button>
+    <button class="card" class:sel={filter === ''} onclick={() => (filter = '')}><b>{list.length}</b><span>{t('toutes')}</span></button>
+    <button class="card" class:sel={filter === 'critical'} onclick={() => (filter = 'critical')}><b style="color:var(--rem)">{counts.critical}</b><span>{t('critiques')}</span></button>
+    <button class="card" class:sel={filter === 'warning'} onclick={() => (filter = 'warning')}><b style="color:var(--mod)">{counts.warning}</b><span>{t('avertissements')}</span></button>
+    <button class="card" class:sel={filter === 'info'} onclick={() => (filter = 'info')}><b>{counts.info}</b><span>{t('informations')}</span></button>
   </div>
-  <div class="toolbar muted">Seuils :
-    <label>certificat critique &lt; <input type="number" min="1" bind:value={crit} style="width:70px" /> j</label>
-    <label>avertissement &lt; <input type="number" min="1" bind:value={warn} style="width:70px" /> j</label>
-    <label>fin de vie proche &lt; <input type="number" min="1" bind:value={eolDays} style="width:70px" /> j</label>
-    <span class="spacer"></span>Table des fins de vie du {app.info?.eol_date}
+  <div class="toolbar muted">{t('Seuils :')}
+    <label>{t('certificat critique <')} <input type="number" min="1" bind:value={crit} style="width:70px" /> j</label>
+    <label>{t('avertissement <')} <input type="number" min="1" bind:value={warn} style="width:70px" /> j</label>
+    <label>{t('fin de vie proche <')} <input type="number" min="1" bind:value={eolDays} style="width:70px" /> j</label>
+    <span class="spacer"></span>{t('Table des fins de vie du {a}', { a: app.info?.eol_date })}
   </div>
   <div class="panel scroll">
     <table>
-      <thead><tr><th>Gravité</th><th>Catégorie</th><th>Alerte</th><th>Détail</th></tr></thead>
+      <thead><tr><th>{t('Gravité')}</th><th>{t('Catégorie')}</th><th>{t('Alerte')}</th><th>{t('Détail')}</th></tr></thead>
       <tbody>
         {#each shown as a}
           <tr><td><span class="badge {a.severity}">{sevLabel[a.severity]}</span></td><td>{catLabel[a.category] ?? '—'}</td><td>{a.title}</td><td class="muted">{a.detail}</td></tr>
         {/each}
       </tbody>
     </table>
-    {#if !shown.length}<div class="empty">Aucune alerte.</div>{/if}
+    {#if !shown.length}<div class="empty">{t('Aucune alerte.')}</div>{/if}
   </div>
 {/if}

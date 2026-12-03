@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../lib/i18n.svelte'
   import { api, type snapshot } from '../lib/api'
   import { app, askPassword, run, toast } from '../lib/state.svelte'
   import { categories, catLabel, fmtDate } from '../lib/labels'
@@ -44,54 +45,54 @@
   async function save() {
     let pw = ''
     if (summary?.contains_keys) {
-      const p = await askPassword('Phrase de passe pour chiffrer le relevé (obligatoire : clés complètes)')
+      const p = await askPassword(t('Phrase de passe pour chiffrer le relevé (obligatoire : clés complètes)'))
       if (!p) return
       pw = p
     }
     const p = await run('Enregistrement…', async () => (await api()).SaveSnapshot(app.current, pw))
-    if (p) toast('ok', `Enregistré : ${p}`)
+    if (p) toast('ok', t('Enregistré : {a}', { a: p }))
   }
   async function saveEncrypted() {
-    const p = await askPassword('Phrase de passe pour chiffrer le relevé')
+    const p = await askPassword(t('Phrase de passe pour chiffrer le relevé'))
     if (!p) return
     const r = await run('Enregistrement…', async () => (await api()).SaveSnapshot(app.current, p))
-    if (r) toast('ok', `Enregistré (chiffré) : ${r}`)
+    if (r) toast('ok', t('Enregistré (chiffré) : {a}', { a: r }))
   }
 </script>
 
 {#if !app.snaps.length}
-  <div class="panel empty">Aucun relevé chargé. <button class="link" onclick={() => (app.view = 'home')}>Relever ce poste ou ouvrir un relevé</button></div>
+  <div class="panel empty">{t('Aucun relevé chargé.')} <button class="link" onclick={() => (app.view = 'home')}>{t('Relever ce poste ou ouvrir un relevé')}</button></div>
 {:else}
   <div class="toolbar">
-    <h1 style="margin:0">Inventaire</h1>
+    <h1 style="margin:0">{t('Inventaire')}</h1>
     <SnapPicker bind:value={app.current} />
     <span class="spacer"></span>
-    <button onclick={save}>Enregistrer .releve</button>
-    <button onclick={saveEncrypted} title="AES-256-GCM">Enregistrer chiffré</button>
+    <button onclick={save}>{t('Enregistrer .releve')}</button>
+    <button onclick={saveEncrypted} title="AES-256-GCM">{t('Enregistrer chiffré')}</button>
     <Exports onexport={async (f) => (await api()).ExportSnapshot(app.current, f)} />
   </div>
   {#if snap}
-    <p class="muted host">{snap.host.os_name} {snap.host.os_display_version} (build {snap.host.os_build}) · {snap.host.arch}{snap.host.domain ? ' · ' + snap.host.domain : ''}{snap.host.model ? ' · ' + snap.host.manufacturer + ' ' + snap.host.model : ''} · relevé du {fmtDate(snap.created_at)}
-      {#if snap.degraded}<span class="badge warning">mode dégradé (sans admin)</span>{/if}</p>
+    <p class="muted host">{t('{a} {b} (build {c}) · {d}{e}{f} · relevé du {g}', { a: snap.host.os_name, b: snap.host.os_display_version, c: snap.host.os_build, d: snap.host.arch, e: snap.host.domain ? ' · ' + snap.host.domain : '', f: snap.host.model ? ' · ' + snap.host.manufacturer + ' ' + snap.host.model : '', g: fmtDate(snap.created_at) })}
+      {#if snap.degraded}<span class="badge warning">{t('mode dégradé (sans admin)')}</span>{/if}</p>
     <div class="tabs">
       {#each categories as c}
         {#if counts[c]}<button class:sel={cat === c && !q} onclick={() => { cat = c; q = ''; limit = 400 }}>{catLabel[c]} <span class="muted">{counts[c]}</span></button>{/if}
       {/each}
     </div>
     <div class="toolbar">
-      <input type="search" placeholder="Recherche globale (nom, version, chemin…)" bind:value={q} />
-      {#if hiddenCount && !q}<label><input type="checkbox" bind:checked={showHidden} /> afficher les {hiddenCount} éléments système / masqués</label>{/if}
-      {#if summary?.contains_keys}<label><input type="checkbox" bind:checked={reveal} /> afficher les clés complètes</label>{/if}
-      <span class="spacer"></span><span class="muted">{rows.length} élément(s)</span>
+      <input type="search" placeholder={t('Recherche globale (nom, version, chemin…)')} bind:value={q} />
+      {#if hiddenCount && !q}<label><input type="checkbox" bind:checked={showHidden} /> {t('afficher les {a} éléments système / masqués', { a: hiddenCount })}</label>{/if}
+      {#if summary?.contains_keys}<label><input type="checkbox" bind:checked={reveal} /> {t('afficher les clés complètes')}</label>{/if}
+      <span class="spacer"></span><span class="muted">{t('{a} élément(s)', { a: rows.length })}</span>
     </div>
     <div class="panel scroll">
       <table>
-        <thead><tr>{#if q}<th>Catégorie</th>{/if}<th>Nom</th><th>Version / valeur</th><th>Type</th><th>Éditeur</th><th>Arch.</th></tr></thead>
+        <thead><tr>{#if q}<th>{t('Catégorie')}</th>{/if}<th>{t('Nom')}</th><th>{t('Version / valeur')}</th><th>{t('Type')}</th><th>{t('Éditeur')}</th><th>{t('Arch.')}</th></tr></thead>
         <tbody>
           {#each rows.slice(0, limit) as e (e.key)}
             <tr class="row" onclick={() => (open = open === e.key ? null : e.key)}>
               {#if q}<td>{catLabel[e.category]}</td>{/if}
-              <td>{e.name}{#if e.attrs?.wins_path === 'true'} <span class="badge ok">gagne le PATH</span>{/if}{#if e.attrs?.exists === 'false'} <span class="badge critical">inexistant</span>{/if}{#if e.attrs?.status && e.category === 'focus'} <span class="badge {e.attrs.status}">{e.attrs.status}</span>{/if}</td>
+              <td>{e.name}{#if e.attrs?.wins_path === 'true'} <span class="badge ok">{t('gagne le PATH')}</span>{/if}{#if e.attrs?.exists === 'false'} <span class="badge critical">{t('inexistant')}</span>{/if}{#if e.attrs?.status && e.category === 'focus'} <span class="badge {e.attrs.status}">{e.attrs.status}</span>{/if}</td>
               <td class="mono">{e.version}</td><td>{e.kind}</td><td>{e.publisher}</td><td>{e.arch}</td>
             </tr>
             {#if open === e.key}
@@ -103,11 +104,11 @@
           {/each}
         </tbody>
       </table>
-      {#if rows.length > limit}<div class="empty"><button onclick={() => (limit += 1000)}>Afficher plus ({rows.length - limit} restants)</button></div>{/if}
-      {#if !rows.length}<div class="empty">Aucun élément.</div>{/if}
+      {#if rows.length > limit}<div class="empty"><button onclick={() => (limit += 1000)}>{t('Afficher plus ({a} restants)', { a: rows.length - limit })}</button></div>{/if}
+      {#if !rows.length}<div class="empty">{t('Aucun élément.')}</div>{/if}
     </div>
     {#if snap.warnings?.length}
-      <details><summary class="muted">{snap.warnings.length} avertissement(s) de collecte</summary>
+      <details><summary class="muted">{t('{a} avertissement(s) de collecte', { a: snap.warnings.length })}</summary>
         <ul>{#each snap.warnings as w}<li><b>{w.collector}</b> — {w.message}</li>{/each}</ul></details>
     {/if}
   {/if}

@@ -1,3 +1,4 @@
+import { t } from './i18n.svelte'
 import { api, type main } from './api'
 import { errMsg } from './labels'
 
@@ -60,7 +61,7 @@ export async function openFiles() {
         break
       } catch (e) {
         if (errMsg(e).includes('PASSWORD_REQUIRED') || errMsg(e).includes('phrase de passe')) {
-          const p = await askPassword(`Phrase de passe pour ${f.split(/[\\/]/).pop()}`)
+          const p = await askPassword(t('Phrase de passe pour {a}', { a: f.split(/[\\/]/).pop() ?? f }))
           if (p === null) break
           pw = p
           continue

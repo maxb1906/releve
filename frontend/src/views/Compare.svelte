@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../lib/i18n.svelte'
   import { api, type diff } from '../lib/api'
   import { app, toast } from '../lib/state.svelte'
   import { categories, catLabel, fmtDate, typeLabel } from '../lib/labels'
@@ -50,12 +51,12 @@
 </script>
 
 {#if app.snaps.length < 2}
-  <div class="panel empty">Chargez au moins deux relevés pour les comparer. <button class="link" onclick={() => (app.view = 'home')}>Accueil</button></div>
+  <div class="panel empty">{t('Chargez au moins deux relevés pour les comparer.')} <button class="link" onclick={() => (app.view = 'home')}>{t('Accueil')}</button></div>
 {:else}
   <div class="toolbar">
-    <h1 style="margin:0">Comparaison A/B</h1>
+    <h1 style="margin:0">{t('Comparaison A/B')}</h1>
     <SnapPicker bind:value={app.compareA} label="A (référence)" />
-    <button onclick={swap} title="Inverser A et B">⇄</button>
+    <button onclick={swap} title={t('Inverser A et B')}>⇄</button>
     <SnapPicker bind:value={app.compareB} label="B" />
     <span class="spacer"></span>
     <Exports onexport={async (f) => (await api()).ExportDiff(app.compareA, app.compareB, opts, f)} />
@@ -65,7 +66,7 @@
     {#each result.warnings ?? [] as w}<p class="warnline">⚠ {w}</p>{/each}
     <div class="layout">
       <nav class="panel tree">
-        <button class:sel={cat === ''} onclick={() => (cat = '')}><span>Toutes catégories</span><span class="n">{(result.changes ?? []).filter((c) => c.type !== 'same').length}</span></button>
+        <button class:sel={cat === ''} onclick={() => (cat = '')}><span>{t('Toutes catégories')}</span><span class="n">{(result.changes ?? []).filter((c) => c.type !== 'same').length}</span></button>
         {#each Object.entries(tree) as [c, s]}
           <button class:sel={cat === c} onclick={() => (cat = c)}>
             <span>{catLabel[c]}</span>
@@ -73,23 +74,23 @@
           </button>
         {/each}
         <div class="foc">
-          {#if hasFocus}<button class="primary" onclick={focusExe}>◎ Focus exe</button>
-          {:else}<button onclick={() => (app.view = 'focus')}>◎ Focus exe…</button>
-            <small class="muted">Aucun relevé ne contient d'analyse d'exécutable : utilisez <span class="mono">snapshot --focus</span> ou l'écran Focus.</small>{/if}
+          {#if hasFocus}<button class="primary" onclick={focusExe}>{t('◎ Focus exe')}</button>
+          {:else}<button onclick={() => (app.view = 'focus')}>{t('◎ Focus exe…')}</button>
+            <small class="muted">{t("Aucun relevé ne contient d'analyse d'exécutable : utilisez")} <span class="mono">snapshot --focus</span> {t("ou l'écran Focus.")}</small>{/if}
         </div>
       </nav>
       <section>
         <div class="toolbar">
-          <input type="search" placeholder="Filtrer les écarts…" bind:value={q} />
-          <label><input type="checkbox" bind:checked={onlyDiff} /> différences uniquement</label>
-          <label><input type="checkbox" bind:checked={types.removed} /> <span class="badge removed">absents de B {counts.removed}</span></label>
-          <label><input type="checkbox" bind:checked={types.added} /> <span class="badge added">en plus sur B {counts.added}</span></label>
-          <label><input type="checkbox" bind:checked={types.modified} /> <span class="badge modified">modifiés {counts.modified}</span></label>
-          <label title="Dates d'installation, GUID de cache, variables volatiles…"><input type="checkbox" bind:checked={noise} /> inclure le bruit ({result.ignored} ignoré(s))</label>
+          <input type="search" placeholder={t('Filtrer les écarts…')} bind:value={q} />
+          <label><input type="checkbox" bind:checked={onlyDiff} /> {t('différences uniquement')}</label>
+          <label><input type="checkbox" bind:checked={types.removed} /> <span class="badge removed">{t('absents de B {a}', { a: counts.removed })}</span></label>
+          <label><input type="checkbox" bind:checked={types.added} /> <span class="badge added">{t('en plus sur B {a}', { a: counts.added })}</span></label>
+          <label><input type="checkbox" bind:checked={types.modified} /> <span class="badge modified">{t('modifiés {a}', { a: counts.modified })}</span></label>
+          <label title={t("Dates d'installation, GUID de cache, variables volatiles…")}><input type="checkbox" bind:checked={noise} /> {t('inclure le bruit ({a} ignoré(s))', { a: result.ignored })}</label>
         </div>
         <div class="panel scroll">
           <table>
-            <thead><tr><th title="Pertinence">Pert.</th><th>Écart</th><th>Élément</th><th class="col">A — {result.a.name}</th><th class="col">B — {result.b.name}</th></tr></thead>
+            <thead><tr><th title={t('Pertinence')}>{t('Pert.')}</th><th>{t('Écart')}</th><th>{t('Élément')}</th><th class="col">A — {result.a.name}</th><th class="col">B — {result.b.name}</th></tr></thead>
             <tbody>
               {#each shown.slice(0, limit) as c, i (c.key + i)}
                 <tr class="row" onclick={() => (open = open === c.key ? null : c.key)}>
@@ -98,7 +99,7 @@
                   <td>{c.name}<br /><small class="muted">{catLabel[c.category]} · {c.kind}{c.reason ? ' · ' + c.reason : ''}</small></td>
                   {#if c.type === 'modified'}
                     <td colspan="2"><ul class="fields">{#each (c.fields ?? []).slice(0, open === c.key ? 99 : 4) as f}<li><span class="muted">{f.field}</span> <del>{f.a || '∅'}</del> → <ins>{f.b || '∅'}</ins></li>{/each}
-                      {#if (c.fields ?? []).length > 4 && open !== c.key}<li class="muted">… {(c.fields ?? []).length - 4} autre(s)</li>{/if}</ul></td>
+                      {#if (c.fields ?? []).length > 4 && open !== c.key}<li class="muted">{t('… {a} autre(s)', { a: (c.fields ?? []).length - 4 })}</li>{/if}</ul></td>
                   {:else}
                     <td class="mono">{#if c.a}{c.a.version || '✓'}<br /><small class="muted">{pathOf(c.a)}</small>{:else}<span class="muted">—</span>{/if}</td>
                     <td class="mono">{#if c.b}{c.b.version || '✓'}<br /><small class="muted">{pathOf(c.b)}</small>{#if c.b.attrs?.note}<br /><small class="warnline">{c.b.attrs.note}</small>{/if}{:else}<span class="muted">—</span>{/if}</td>
@@ -110,8 +111,8 @@
               {/each}
             </tbody>
           </table>
-          {#if shown.length > limit}<div class="empty"><button onclick={() => (limit += 1000)}>Afficher plus ({shown.length - limit})</button></div>{/if}
-          {#if !shown.length}<div class="empty">Aucun écart avec ces filtres.</div>{/if}
+          {#if shown.length > limit}<div class="empty"><button onclick={() => (limit += 1000)}>{t('Afficher plus ({a})', { a: shown.length - limit })}</button></div>{/if}
+          {#if !shown.length}<div class="empty">{t('Aucun écart avec ces filtres.')}</div>{/if}
         </div>
       </section>
     </div>
