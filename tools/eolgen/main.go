@@ -17,6 +17,9 @@ import (
 var products = []string{
 	"dotnet", "dotnetfx", "python", "nodejs", "powershell", "eclipse-temurin", "oracle-jdk", "amazon-corretto",
 	"azul-zulu", "microsoft-build-of-openjdk", "windows", "windows-server", "office", "mssqlserver",
+	// Logiciels courants reconnus par alias (internal/eol/alias.go).
+	"firefox", "chrome", "php", "postgresql", "mysql", "mariadb", "virtualbox", "veeam-backup-and-replication",
+	"notepad-plus-plus", "tomcat", "libreoffice",
 }
 
 type release struct {

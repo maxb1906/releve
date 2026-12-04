@@ -67,6 +67,8 @@ func Compute(s *snapshot.Snapshot, th Thresholds, now time.Time) []Alert {
 				javaCount++
 			}
 			runtimeAlerts(e, th, now, add)
+		case snapshot.CatSoftware:
+			softwareAlerts(e, th, now, add)
 		case snapshot.CatEnv:
 			envAlerts(e, add)
 		case snapshot.CatDLL:
@@ -74,9 +76,7 @@ func Compute(s *snapshot.Snapshot, th Thresholds, now time.Time) []Alert {
 				add(Warning, e.Category, "dll-injection", "Injection de DLL active : "+e.Name, e.Version, e.Key)
 			}
 		case snapshot.CatLicense:
-			if (e.Kind == "windows" || e.Kind == "office") && e.Attr("status") != "" && e.Attr("status") != "Activé" {
-				add(Warning, e.Category, "license-not-activated", e.Name+" non activé", e.Attr("status")+" — canal "+e.Attr("channel"), e.Key)
-			}
+			licenseAlerts(e, add)
 		case snapshot.CatFocus:
 			switch e.Attr("status") {
 			case "missing":
@@ -228,6 +228,24 @@ func runtimeAlerts(e snapshot.Entity, th Thresholds, now time.Time, add adder) {
 		}
 		eolAlert(label, st, th, add, e.Category, e.Key)
 	}
+}
+
+// softwareAlerts : fins de support des logiciels courants reconnus par
+// alias (eol.Software) et vulnérabilités activement exploitées (vuln).
+func softwareAlerts(e snapshot.Entity, th Thresholds, now time.Time, add adder) {
+	if e.Version == "" {
+		return
+	}
+	if p := eol.Software(e.Name); p != "" {
+		if st, ok := eol.Check(p, e.Version, now); ok {
+			label := e.Name
+			if !strings.Contains(label, e.Version) {
+				label += " " + e.Version
+			}
+			eolAlert(label, st, th, add, e.Category, e.Key)
+		}
+	}
+	vulnAlerts(e, add)
 }
 
 func vendorFromName(n string) string {

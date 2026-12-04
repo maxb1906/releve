@@ -31,3 +31,33 @@ func TestLookup(t *testing.T) {
 		t.Fatal("date de génération")
 	}
 }
+
+func TestSoftwareAlias(t *testing.T) {
+	cases := map[string]string{
+		"Mozilla Firefox (x64 fr)":           "firefox",
+		"Google Chrome":                      "chrome",
+		"PostgreSQL 13 ":                     "postgresql",
+		"MySQL Server 8.0":                   "mysql",
+		"Oracle VM VirtualBox 6.1.40":        "virtualbox",
+		"Veeam Backup & Replication":         "veeam-backup-and-replication",
+		"Notepad++ (64-bit x64)":             "notepad-plus-plus",
+		"LibreOffice 7.5.3.2":                "libreoffice",
+		"LibreOffice 7.5 Help Pack (French)": "",
+		"Apache Tomcat 9.0 Tomcat9":          "tomcat",
+		"PHP Manager for IIS":                "php",
+		"Microsoft Edge":                     "",
+		"Google Chrome Remote Desktop Host":  "",
+	}
+	for n, want := range cases {
+		if got := Software(n); got != want {
+			t.Errorf("%q: %q, attendu %q", n, got, want)
+		}
+	}
+	now := time.Date(2026, 12, 4, 0, 0, 0, 0, time.UTC)
+	if st, ok := Check("virtualbox", "6.1.40", now); !ok || !st.Expired {
+		t.Errorf("VirtualBox 6.1 : %+v %v", st, ok)
+	}
+	if _, ok := Check("firefox", "abc", now); ok {
+		t.Error("version illisible : inconnu")
+	}
+}

@@ -120,6 +120,16 @@ Chaque collecteur tourne en parallèle avec son propre délai. Un échec, une pa
 
 La table `internal/eol/data.json` est **embarquée au build** à partir d'endoflife.date (`go generate ./internal/eol`). Elle est complétée par une table manuelle (VC++ 2005-2013, SQL Native Client). Aucune requête réseau n'est faite à l'exécution.
 
+Les **programmes installés** courants sont reconnus par alias (`internal/eol/alias.go` : Firefox, Chrome, PHP, PostgreSQL, MySQL, MariaDB, VirtualBox, Veeam B&R, Notepad++, Tomcat, LibreOffice) ; un logiciel non reconnu reste sans verdict, jamais « supporté ».
+
+### Vulnérabilités exploitées (hors ligne)
+
+`internal/vuln/data.json` est généré au build (`go generate ./internal/vuln`, clé `NVD_API_KEY` facultative) : vulnérabilités du **catalogue KEV de la CISA** concernant les logiciels à fort risque (navigateurs, lecteurs PDF, 7-Zip, WinRAR, Notepad++, TeamViewer, AnyDesk, PuTTY, VLC, WinSCP, Veeam), avec les plages de versions de la NVD. Une version couverte donne une alerte « vulnérabilités exploitées possibles » datée de la base (un correctif rétroporté peut fausser le rapprochement).
+
+### Licences Microsoft
+
+Activation, période de grâce restante, client KMS (hôte à vérifier), édition en volume installée avec une clé Retail/OEM : constats **à rapprocher du contrat**, sans verdict de conformité juridique.
+
 ---
 
 ## Garanties
@@ -137,7 +147,7 @@ go test ./...                                   # tous les tests (Linux ou Windo
 wails build -platform windows/amd64 -tags webkit2_41
 make build-all                                  # dist/releve-windows-{amd64,arm64}.exe (go build, sans le CLI Wails)
 scripts/build.sh 1.0.0                          # tests + zips amd64/arm64 + SHA256SUMS dans dist/
-EOL=1 scripts/build.sh 1.0.0                    # idem, en régénérant la table des fins de vie
+EOL=1 scripts/build.sh 1.0.0                    # idem, en régénérant les tables fins de vie et KEV/NVD
 cd frontend && npm run dev                      # aperçu navigateur avec jeu de démonstration
 #   http://localhost:5173/#demo=compare  (ou inventory, alerts, fleet)
 go run ./tools/mockgen                          # régénère les données de l'aperçu

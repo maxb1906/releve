@@ -105,6 +105,10 @@ var ruleEN = map[string]string{
 	"dotnet-strongcrypto":   ".NET strong cryptography not enforced",
 	"utf8-beta":             "Beta \"UTF-8 for Unicode\" option enabled",
 	"uac":                   "UAC",
+	"kev":                   "Possibly exploited vulnerabilities",
+	"license-grace":         "Licence grace period",
+	"license-kms":           "KMS client (check the host)",
+	"license-channel":       "Volume edition with a non-volume key",
 }
 
 // ruleNL donne le libellé néerlandais des règles d'alerte (contrat v2).
@@ -134,6 +138,10 @@ var ruleNL = map[string]string{
 	"dotnet-strongcrypto":   ".NET sterke cryptografie niet afgedwongen",
 	"utf8-beta":             "Bèta-optie \"UTF-8 voor Unicode\" ingeschakeld",
 	"uac":                   "UAC",
+	"kev":                   "Mogelijk uitgebuite kwetsbaarheden",
+	"license-grace":         "Respijtperiode licentie",
+	"license-kms":           "KMS-client (host controleren)",
+	"license-channel":       "Volume-editie met een niet-volumesleutel",
 }
 
 // translated rend un titre d'alerte dans une autre langue : libellé de la
