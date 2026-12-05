@@ -1,749 +1,936 @@
 {
  "(chiffrés ou non) ou JSON. Choisissez-en deux pour les comparer directement.": {
+  "de": "(verschlüsselt oder nicht) oder JSON. Zwei auswählen, um sie direkt zu vergleichen.",
   "en": "(encrypted or not) or JSON. Pick two to compare them directly.",
   "nl": "(versleuteld of niet) of JSON. Kies er twee om ze meteen te vergelijken."
  },
  "(différée)": {
+  "de": "(verzögert)",
   "en": "(delayed)",
   "nl": "(uitgesteld)"
  },
  "(enregistrement chiffré obligatoire)": {
+  "de": "(verschlüsseltes Speichern erforderlich)",
   "en": "(encrypted save required)",
   "nl": "(versleuteld opslaan verplicht)"
  },
  "(un poste qui marche, un qui plante).": {
+  "de": "(ein Rechner, der funktioniert, einer, der abstürzt).",
   "en": "(one computer that works, one that crashes).",
   "nl": "(een computer die werkt, een die vastloopt)."
  },
  ", puis ouvrez les deux relevés. Vous pouvez aussi analyser ici et ajouter le résultat au relevé courant.": {
+  "de": "dann beide Aufnahmen öffnen. Sie können auch hier analysieren und das Ergebnis der aktuellen Aufnahme hinzufügen.",
   "en": "then open both snapshots. You can also analyse here and add the result to the current snapshot.",
   "nl": "en open daarna beide inventarissen. U kunt ook hier analyseren en het resultaat aan de huidige inventaris toevoegen."
  },
  "API set": {
+  "de": "API-Set",
   "en": "API set",
   "nl": "API set"
  },
  "Accueil": {
+  "de": "Startseite",
   "en": "Home",
   "nl": "Start"
  },
  "Administrateur": {
+  "de": "Administrator",
   "en": "Administrator",
   "nl": "Beheerder"
  },
  "Afficher plus ({a} restants)": {
+  "de": "Mehr anzeigen (noch {a})",
   "en": "Show more ({a} left)",
   "nl": "Meer tonen (nog {a})"
  },
  "Afficher plus ({a})": {
+  "de": "Mehr anzeigen ({a})",
   "en": "Show more ({a})",
   "nl": "Meer tonen ({a})"
  },
  "Ajout au relevé…": {
+  "de": "Wird der Aufnahme hinzugefügt…",
   "en": "Adding to the snapshot…",
   "nl": "Toevoegen aan de inventaris…"
  },
  "Ajouter au relevé courant": {
+  "de": "Der aktuellen Aufnahme hinzufügen",
   "en": "Add to the current snapshot",
   "nl": "Aan de huidige inventaris toevoegen"
  },
  "Alerte": {
+  "de": "Warnung",
   "en": "Alert",
   "nl": "Waarschuwing"
  },
  "Alertes": {
+  "de": "Warnungen",
   "en": "Alerts",
   "nl": "Waarschuwingen"
  },
  "Analyse ajoutée à {a} : enregistrez-le pour la comparer": {
+  "de": "Analyse zu {a} hinzugefügt: speichern, um sie zu vergleichen",
   "en": "Analysis added to {a}: save it to compare it",
   "nl": "Analyse toegevoegd aan {a}: sla de inventaris op om hem te vergelijken"
  },
  "Analyse des dépendances…": {
+  "de": "Abhängigkeiten werden analysiert…",
   "en": "Analysing dependencies…",
   "nl": "Afhankelijkheden analyseren…"
  },
  "Analyser": {
+  "de": "Analysieren",
   "en": "Analyse",
   "nl": "Analyseren"
  },
  "Analyser sur ce poste": {
+  "de": "Auf diesem Rechner analysieren",
   "en": "Analyse on this computer",
   "nl": "Op deze computer analyseren"
  },
  "Annuler": {
+  "de": "Abbrechen",
   "en": "Cancel",
   "nl": "Annuleren"
  },
  "Aperçu navigateur (démo)": {
+  "de": "Browservorschau (Demo)",
   "en": "Browser preview (demo)",
   "nl": "Browservoorbeeld (demo)"
  },
  "Arch.": {
+  "de": "Arch.",
   "en": "Arch.",
   "nl": "Arch."
  },
  "Aucun certificat personnel n'expire dans les 90 jours.": {
+  "de": "Kein persönliches Zertifikat läuft innerhalb von 90 Tagen ab.",
   "en": "No personal certificate expires within 90 days.",
   "nl": "Geen persoonlijk certificaat verloopt binnen 90 dagen."
  },
  "Aucun relevé chargé ne contient d'analyse. Sur chaque poste :": {
+  "de": "Keine geladene Aufnahme enthält eine Analyse. Auf jedem Rechner:",
   "en": "No loaded snapshot contains an analysis. On each computer:",
   "nl": "Geen enkele geladen inventaris bevat een analyse. Op elke computer:"
  },
  "Aucun relevé chargé.": {
+  "de": "Keine Aufnahme geladen.",
   "en": "No snapshot loaded.",
   "nl": "Geen inventaris geladen."
  },
  "Aucun relevé ne contient d'analyse d'exécutable : utilisez": {
+  "de": "Keine Aufnahme enthält eine Programmanalyse: verwenden Sie",
   "en": "No snapshot contains an executable analysis: use",
   "nl": "Geen enkele inventaris bevat een analyse van een uitvoerbaar bestand: gebruik"
  },
  "Aucun écart avec ces filtres.": {
+  "de": "Kein Unterschied mit diesen Filtern.",
   "en": "No difference with these filters.",
   "nl": "Geen verschil met deze filters."
  },
  "Aucun élément.": {
+  "de": "Kein Element.",
   "en": "No item.",
   "nl": "Geen element."
  },
  "Aucune alerte.": {
+  "de": "Keine Warnung.",
   "en": "No alert.",
   "nl": "Geen waarschuwing."
  },
  "C'est une estimation explicative : SxS, SetDllDirectory et LoadLibrary dynamiques ne sont pas simulés.": {
+  "de": "Dies ist eine erklärende Schätzung: SxS, SetDllDirectory und dynamische LoadLibrary-Aufrufe werden nicht simuliert.",
   "en": "This is an explanatory estimate: SxS, SetDllDirectory and dynamic LoadLibrary calls are not simulated.",
   "nl": "Het is een verklarende schatting: SxS, SetDllDirectory en dynamische LoadLibrary-aanroepen worden niet gesimuleerd."
  },
  "Catégorie": {
+  "de": "Kategorie",
   "en": "Category",
   "nl": "Categorie"
  },
  "Certificat": {
+  "de": "Zertifikat",
   "en": "Certificate",
   "nl": "Certificaat"
  },
  "Certificats": {
+  "de": "Zertifikate",
   "en": "Certificates",
   "nl": "Certificaten"
  },
  "Certificats qui expirent sur le parc": {
+  "de": "Im Bestand ablaufende Zertifikate",
   "en": "Certificates expiring across the fleet",
   "nl": "Certificaten die in het park verlopen"
  },
  "Chargement de la démonstration…": {
+  "de": "Demo wird geladen…",
   "en": "Loading the demo…",
   "nl": "Demonstratie laden…"
  },
  "Charger aussi la démonstration": {
+  "de": "Auch die Demo laden",
   "en": "Also load the demo",
   "nl": "Ook de demonstratie laden"
  },
  "Charger la démonstration": {
+  "de": "Die Demo laden",
   "en": "Load the demo",
   "nl": "De demonstratie laden"
  },
  "Chargez au moins deux relevés pour les comparer.": {
+  "de": "Mindestens zwei Aufnahmen laden, um sie zu vergleichen.",
   "en": "Load at least two snapshots to compare them.",
   "nl": "Laad minstens twee inventarissen om ze te vergelijken."
  },
  "Collecte": {
+  "de": "Erfassung",
   "en": "Collection",
   "nl": "Verzameling"
  },
  "Collecteur": {
+  "de": "Erfasser",
   "en": "Collector",
   "nl": "Collector"
  },
  "Comparaison A/B": {
+  "de": "A/B-Vergleich",
   "en": "A/B comparison",
   "nl": "Vergelijking A/B"
  },
  "Comparer": {
+  "de": "Vergleichen",
   "en": "Compare",
   "nl": "Vergelijken"
  },
  "Comparer deux relevés": {
+  "de": "Zwei Aufnahmen vergleichen",
   "en": "Compare two snapshots",
   "nl": "Twee inventarissen vergelijken"
  },
  "Comparer entre deux postes": {
+  "de": "Zwischen zwei Rechnern vergleichen",
   "en": "Compare between two computers",
   "nl": "Vergelijken tussen twee computers"
  },
  "DLL": {
+  "de": "DLL",
   "en": "DLL",
   "nl": "DLL"
  },
  "Date": {
+  "de": "Datum",
   "en": "Date",
   "nl": "Datum"
  },
  "Dates d'installation, GUID de cache, variables volatiles…": {
+  "de": "Installationsdaten, Cache-GUIDs, flüchtige Variablen…",
   "en": "Install dates, cache GUIDs, volatile variables…",
   "nl": "Installatiedatums, cache-GUID's, vluchtige variabelen…"
  },
  "Depuis les relevés chargés": {
+  "de": "Aus den geladenen Aufnahmen",
   "en": "From the loaded snapshots",
   "nl": "Uit de geladen inventarissen"
  },
  "Diff A/B classé par pertinence : runtimes, DLL et accès aux données en tête.": {
+  "de": "A/B-Vergleich nach Relevanz sortiert: Laufzeitumgebungen, DLLs und Datenzugriff zuerst.",
   "en": "A/B diff ranked by relevance: runtimes, DLLs and data access first.",
   "nl": "A/B-verschil gerangschikt op relevantie: runtimes, DLL's en gegevenstoegang eerst."
  },
  "Disponible uniquement sous Windows. Ouvrez des relevés existants ou chargez la démonstration.": {
+  "de": "Nur unter Windows verfügbar. Vorhandene Aufnahmen öffnen oder die Demo laden.",
   "en": "Only available on Windows. Open existing snapshots or load the demo.",
   "nl": "Alleen beschikbaar onder Windows. Open bestaande inventarissen of laad de demonstratie."
  },
  "Démonstration…": {
+  "de": "Demo…",
   "en": "Demo…",
   "nl": "Demonstratie…"
  },
  "Détail": {
+  "de": "Detail",
   "en": "Detail",
   "nl": "Detail"
  },
  "Enregistrer .releve": {
+  "de": ".releve speichern",
   "en": "Save .releve",
   "nl": ".releve opslaan"
  },
  "Enregistrer chiffré": {
+  "de": "Verschlüsselt speichern",
   "en": "Save encrypted",
   "nl": "Versleuteld opslaan"
  },
  "Enregistré (chiffré) : {a}": {
+  "de": "Gespeichert (verschlüsselt): {a}",
   "en": "Saved (encrypted): {a}",
   "nl": "Opgeslagen (versleuteld): {a}"
  },
  "Enregistré : {a}": {
+  "de": "Gespeichert: {a}",
   "en": "Saved: {a}",
   "nl": "Opgeslagen: {a}"
  },
  "Entités": {
+  "de": "Einträge",
   "en": "Entities",
   "nl": "Entiteiten"
  },
  "Environnement": {
+  "de": "Umgebung",
   "en": "Environment",
   "nl": "Omgeving"
  },
  "Expire le": {
+  "de": "Läuft ab am",
   "en": "Expires on",
   "nl": "Vervalt op"
  },
  "Exporter": {
+  "de": "Exportieren",
   "en": "Export",
   "nl": "Exporteren"
  },
  "Exporté : {a}": {
+  "de": "Exportiert: {a}",
   "en": "Exported: {a}",
   "nl": "Geëxporteerd: {a}"
  },
  "Fermer": {
+  "de": "Schließen",
   "en": "Close",
   "nl": "Sluiten"
  },
  "Fichiers": {
+  "de": "Dateien",
   "en": "Files",
   "nl": "Bestanden"
  },
  "Filtrer les écarts…": {
+  "de": "Unterschiede filtern…",
   "en": "Filter differences…",
   "nl": "Verschillen filteren…"
  },
  "Filtrer…": {
+  "de": "Filtern…",
   "en": "Filter…",
   "nl": "Filteren…"
  },
  "Focus exe": {
+  "de": "Fokus Programm",
   "en": "Focus exe",
   "nl": "Focus exe"
  },
  "Focus exécutable": {
+  "de": "Programmfokus",
   "en": "Executable focus",
   "nl": "Focus op uitvoerbaar bestand"
  },
  "Gravité": {
+  "de": "Schweregrad",
   "en": "Severity",
   "nl": "Ernst"
  },
  "Importer un dossier de relevés…": {
+  "de": "Einen Ordner mit Aufnahmen importieren…",
   "en": "Import a folder of snapshots…",
   "nl": "Een map met inventarissen importeren…"
  },
  "Importer un parc": {
+  "de": "Einen Bestand importieren",
   "en": "Import a fleet",
   "nl": "Een park importeren"
  },
  "Importez un dossier de relevés pour construire la matrice.": {
+  "de": "Einen Ordner mit Aufnahmen importieren, um die Matrix zu erstellen.",
   "en": "Import a folder of snapshots to build the matrix.",
   "nl": "Importeer een map met inventarissen om de matrix op te bouwen."
  },
  "Importée par": {
+  "de": "Importiert von",
   "en": "Imported by",
   "nl": "Geïmporteerd door"
  },
  "Inclure les clés de licence complètes": {
+  "de": "Vollständige Lizenzschlüssel einschließen",
   "en": "Include full licence keys",
   "nl": "Volledige licentiesleutels opnemen"
  },
  "Inventaire": {
+  "de": "Inventar",
   "en": "Inventory",
   "nl": "Inventaris"
  },
  "Inventaire applicatif et diff d'environnement, sans installation ni agent. Rien n'est modifié sur le poste et rien ne sort sur le réseau.": {
+  "de": "Anwendungsinventar und Umgebungsvergleich, ohne Installation oder Agent. Am Rechner wird nichts geändert und nichts geht ins Netzwerk.",
   "en": "Application inventory and environment diff, with no installation or agent. Nothing is changed on the computer and nothing goes out on the network.",
   "nl": "Inventaris van toepassingen en omgevingsverschillen, zonder installatie of agent. Er wordt niets op de computer gewijzigd en niets gaat over het netwerk."
  },
  "Inverser A et B": {
+  "de": "A und B tauschen",
   "en": "Swap A and B",
   "nl": "A en B omwisselen"
  },
  "Jours": {
+  "de": "Tage",
   "en": "Days",
   "nl": "Dagen"
  },
  "KnownDLL": {
+  "de": "KnownDLL",
   "en": "KnownDLL",
   "nl": "KnownDLL"
  },
  "L'analyse locale n'est disponible que sous Windows.": {
+  "de": "Die lokale Analyse ist nur unter Windows verfügbar.",
   "en": "Local analysis is only available on Windows.",
   "nl": "De lokale analyse is alleen beschikbaar onder Windows."
  },
  "Le fichier est chiffré (AES-256-GCM). La phrase de passe n'est ni stockée ni transmise.": {
+  "de": "Die Datei ist verschlüsselt (AES-256-GCM). Die Passphrase wird weder gespeichert noch übertragen.",
   "en": "The file is encrypted (AES-256-GCM). The passphrase is neither stored nor sent.",
   "nl": "Het bestand is versleuteld (AES-256-GCM). De wachtwoordzin wordt niet bewaard of verzonden."
  },
  "Lecture du dossier…": {
+  "de": "Ordner wird gelesen…",
   "en": "Reading the folder…",
   "nl": "Map lezen…"
  },
  "Lecture seule · sans réseau": {
+  "de": "Nur lesend · kein Netzwerk",
   "en": "Read-only · no network",
   "nl": "Alleen-lezen · zonder netwerk"
  },
  "Libellé (facultatif, ex. poste de référence)": {
+  "de": "Bezeichnung (optional, z. B. Referenzrechner)",
   "en": "Label (optional, e.g. reference computer)",
   "nl": "Label (optioneel, bv. referentiecomputer)"
  },
  "Licences": {
+  "de": "Lizenzen",
   "en": "Licences",
   "nl": "Licenties"
  },
  "Logiciels": {
+  "de": "Software",
   "en": "Software",
   "nl": "Software"
  },
  "Logiciels, runtimes, certificats, licences, environnement, DLL, pilotes, pare-feu, services.": {
+  "de": "Software, Laufzeitumgebungen, Zertifikate, Lizenzen, Umgebung, DLLs, Treiber, Firewall, Dienste.",
   "en": "Software, runtimes, certificates, licences, environment, DLLs, drivers, firewall, services.",
   "nl": "Software, runtimes, certificaten, licenties, omgeving, DLL's, stuurprogramma's, firewall, services."
  },
  "Magasin": {
+  "de": "Store",
   "en": "Store",
   "nl": "Archief"
  },
  "Matrice logiciel × machine": {
+  "de": "Matrix Software × Rechner",
   "en": "Software × machine matrix",
   "nl": "Matrix software × computer"
  },
  "Mode standard · élever": {
+  "de": "Standardmodus · erhöhen",
   "en": "Standard mode · elevate",
   "nl": "Standaardmodus · verhogen"
  },
  "Nom": {
+  "de": "Name",
   "en": "Name",
   "nl": "Naam"
  },
  "Ouvrir un relevé": {
+  "de": "Eine Aufnahme öffnen",
   "en": "Open a snapshot",
   "nl": "Een inventaris openen"
  },
  "Ouvrir…": {
+  "de": "Öffnen…",
   "en": "Open…",
   "nl": "Openen…"
  },
  "Parc": {
+  "de": "Bestand",
   "en": "Fleet",
   "nl": "Park"
  },
  "Parcourir…": {
+  "de": "Durchsuchen…",
   "en": "Browse…",
   "nl": "Bladeren…"
  },
  "Pare-feu": {
+  "de": "Firewall",
   "en": "Firewall",
   "nl": "Firewall"
  },
  "Pert.": {
+  "de": "Rel.",
   "en": "Rel.",
   "nl": "Rel."
  },
  "Pertinence": {
+  "de": "Relevanz",
   "en": "Relevance",
   "nl": "Relevantie"
  },
  "Phrase de passe pour chiffrer le relevé": {
+  "de": "Passphrase zum Verschlüsseln der Aufnahme",
   "en": "Passphrase to encrypt the snapshot",
   "nl": "Wachtwoordzin om de inventaris te versleutelen"
  },
  "Phrase de passe pour chiffrer le relevé (obligatoire : clés complètes)": {
+  "de": "Passphrase zum Verschlüsseln der Aufnahme (erforderlich: vollständige Schlüssel)",
   "en": "Passphrase to encrypt the snapshot (required: full keys)",
   "nl": "Wachtwoordzin om de inventaris te versleutelen (verplicht: volledige sleutels)"
  },
  "Phrase de passe pour {a}": {
+  "de": "Passphrase für {a}",
   "en": "Passphrase for {a}",
   "nl": "Wachtwoordzin voor {a}"
  },
  "Pilotes": {
+  "de": "Treiber",
   "en": "Drivers",
   "nl": "Stuurprogramma's"
  },
  "Poste": {
+  "de": "Rechner",
   "en": "Computer",
   "nl": "Computer"
  },
  "Postes": {
+  "de": "Rechner",
   "en": "Computers",
   "nl": "Computers"
  },
  "Pourquoi un exécutable se comporte-t-il différemment ? Relevé lit ses imports PE (y compris delay-load), simule l'ordre de recherche des DLL de Windows et indique quelle DLL est chargée, d'où et en quelle version.": {
+  "de": "Warum verhält sich ein Programm anders? Relevé liest seine PE-Importe (einschließlich Delay-Load), simuliert die DLL-Suchreihenfolge von Windows und zeigt, welche DLL geladen wird, woher und in welcher Version.",
   "en": "Why does an executable behave differently? Relevé reads its PE imports (including delay-load), simulates the Windows DLL search order and shows which DLL is loaded, from where and in which version.",
   "nl": "Waarom gedraagt een uitvoerbaar bestand zich anders? Relevé leest de PE-imports (ook delay-load), simuleert de zoekvolgorde van DLL's in Windows en toont welke DLL wordt geladen, vanwaar en in welke versie."
  },
  "Recherche globale (nom, version, chemin…)": {
+  "de": "Globale Suche (Name, Version, Pfad…)",
   "en": "Global search (name, version, path…)",
   "nl": "Globaal zoeken (naam, versie, pad…)"
  },
  "Relancer avec les droits administrateur (UAC)": {
+  "de": "Mit Administratorrechten neu starten (UAC)",
   "en": "Restart with administrator rights (UAC)",
   "nl": "Opnieuw starten met beheerdersrechten (UAC)"
  },
  "Relever ce poste": {
+  "de": "Eine Aufnahme dieses Rechners erstellen",
   "en": "Take a snapshot of this computer",
   "nl": "Deze computer inventariseren"
  },
  "Relever ce poste ou ouvrir un relevé": {
+  "de": "Eine Aufnahme dieses Rechners erstellen oder eine öffnen",
   "en": "Take a snapshot of this computer or open one",
   "nl": "Deze computer inventariseren of een inventaris openen"
  },
  "Relevé": {
+  "de": "Relevé",
   "en": "Relevé",
   "nl": "Relevé"
  },
  "Relevé du": {
+  "de": "Aufnahme von",
   "en": "Snapshot of",
   "nl": "Inventaris van"
  },
  "Relevé en cours…": {
+  "de": "Aufnahme läuft…",
   "en": "Snapshot in progress…",
   "nl": "Inventaris bezig…"
  },
  "Relevé terminé : {a} entités": {
+  "de": "Aufnahme fertig: {a} Einträge",
   "en": "Snapshot done: {a} entities",
   "nl": "Inventaris voltooid: {a} entiteiten"
  },
  "Relevés chargés": {
+  "de": "Geladene Aufnahmen",
   "en": "Loaded snapshots",
   "nl": "Geladen inventarissen"
  },
  "Runtimes": {
+  "de": "Laufzeitumgebungen",
   "en": "Runtimes",
   "nl": "Runtimes"
  },
  "Runtimes exigés": {
+  "de": "Benötigte Laufzeitumgebungen",
   "en": "Required runtimes",
   "nl": "Vereiste runtimes"
  },
  "Résolue": {
+  "de": "Aufgelöst",
   "en": "Resolved",
   "nl": "Opgelost"
  },
  "Résolution": {
+  "de": "Auflösung",
   "en": "Resolution",
   "nl": "Resolutie"
  },
  "Sans agent : lancez": {
+  "de": "Ohne Agent: ausführen",
   "en": "Agentless: run",
   "nl": "Zonder agent: voer"
  },
  "Sans droits administrateur, pilotes, clés privées et autres profils seront partiels.": {
+  "de": "Ohne Administratorrechte sind Treiber, private Schlüssel und andere Profile unvollständig.",
   "en": "Without administrator rights, drivers, private keys and other profiles will be partial.",
   "nl": "Zonder beheerdersrechten zijn stuurprogramma's, privésleutels en andere profielen onvolledig."
  },
  "Services": {
+  "de": "Dienste",
   "en": "Services",
   "nl": "Services"
  },
  "Seuils :": {
+  "de": "Schwellen:",
   "en": "Thresholds:",
   "nl": "Drempels:"
  },
  "Statut": {
+  "de": "Status",
   "en": "Status",
   "nl": "Status"
  },
  "Système": {
+  "de": "System",
   "en": "System",
   "nl": "Systeem"
  },
  "Table des fins de vie du {a}": {
+  "de": "Tabelle der Lebensenden von {a}",
   "en": "End-of-life table of {a}",
   "nl": "Tabel van de ondersteuningseinden van {a}"
  },
  "Tous éditeurs": {
+  "de": "Alle Herausgeber",
   "en": "All publishers",
   "nl": "Alle uitgevers"
  },
  "Toutes catégories": {
+  "de": "Alle Kategorien",
   "en": "All categories",
   "nl": "Alle categorieën"
  },
  "Type": {
+  "de": "Typ",
   "en": "Type",
   "nl": "Type"
  },
  "Un dossier de relevés donne une matrice logiciel × machine et les certificats qui expirent.": {
+  "de": "Ein Ordner mit Aufnahmen ergibt eine Matrix Software × Rechner und die ablaufenden Zertifikate.",
   "en": "A folder of snapshots gives a software × machine matrix and the expiring certificates.",
   "nl": "Een map met inventarissen geeft een matrix software × computer en de certificaten die verlopen."
  },
  "Valider": {
+  "de": "Bestätigen",
   "en": "Confirm",
   "nl": "Bevestigen"
  },
  "Version": {
+  "de": "Version",
   "en": "Version",
   "nl": "Versie"
  },
  "Version / valeur": {
+  "de": "Version / Wert",
   "en": "Version / value",
   "nl": "Versie / waarde"
  },
  "Via": {
+  "de": "Über",
   "en": "Via",
   "nl": "Via"
  },
  "Vue parc": {
+  "de": "Bestandsansicht",
   "en": "Fleet view",
   "nl": "Parkoverzicht"
  },
  "absent": {
+  "de": "fehlt",
   "en": "absent",
   "nl": "afwezig"
  },
  "absent de B": {
+  "de": "fehlt auf B",
   "en": "missing on B",
   "nl": "ontbreekt op B"
  },
  "absents de B {a}": {
+  "de": "fehlt auf B {a}",
   "en": "missing on B {a}",
   "nl": "ontbreekt op B {a}"
  },
  "afficher les DLL système, KnownDLLs et API sets": {
+  "de": "System-DLLs, KnownDLLs und API-Sets anzeigen",
   "en": "show system DLLs, KnownDLLs and API sets",
   "nl": "systeem-DLL's, KnownDLLs en API sets tonen"
  },
  "afficher les clés complètes": {
+  "de": "vollständige Schlüssel anzeigen",
   "en": "show full keys",
   "nl": "volledige sleutels tonen"
  },
  "afficher les {a} éléments système / masqués": {
+  "de": "die {a} System- / versteckten Elemente anzeigen",
   "en": "show the {a} system / hidden items",
   "nl": "de {a} systeem- / verborgen elementen tonen"
  },
  "arch. incompatible": {
+  "de": "Arch. abweichend",
   "en": "arch. mismatch",
   "nl": "arch. onverenigbaar"
  },
  "arch. incompatibles": {
+  "de": "Arch. abweichend",
   "en": "arch. mismatch",
   "nl": "arch. onverenigbaar"
  },
  "attention": {
+  "de": "Warnung",
   "en": "warning",
   "nl": "let op"
  },
  "avertissement <": {
+  "de": "Warnung <",
   "en": "warning <",
   "nl": "waarschuwing <"
  },
  "avertissements": {
+  "de": "Warnungen",
   "en": "warnings",
   "nl": "waarschuwingen"
  },
  "certificat critique <": {
+  "de": "Zertifikat kritisch <",
   "en": "critical certificate <",
   "nl": "kritiek certificaat <"
  },
  "clés complètes": {
+  "de": "vollständige Schlüssel",
   "en": "full keys",
   "nl": "volledige sleutels"
  },
  "critique": {
+  "de": "kritisch",
   "en": "critical",
   "nl": "kritiek"
  },
  "critiques": {
+  "de": "kritisch",
   "en": "critical",
   "nl": "kritiek"
  },
  "différences uniquement": {
+  "de": "nur Unterschiede",
   "en": "differences only",
   "nl": "alleen verschillen"
  },
  "divergents uniquement": {
+  "de": "nur abweichende",
   "en": "divergent only",
   "nl": "alleen afwijkend"
  },
  "dégradé": {
+  "de": "eingeschränkt",
   "en": "degraded",
   "nl": "beperkt"
  },
  "démonstration": {
+  "de": "Demo",
   "en": "demo",
   "nl": "demonstratie"
  },
  "dépendances": {
+  "de": "Abhängigkeiten",
   "en": "dependencies",
   "nl": "afhankelijkheden"
  },
  "en plus sur B": {
+  "de": "zusätzlich auf B",
   "en": "extra on B",
   "nl": "extra op B"
  },
  "en plus sur B {a}": {
+  "de": "zusätzlich auf B {a}",
   "en": "extra on B {a}",
   "nl": "extra op B {a}"
  },
  "fin de vie proche <": {
+  "de": "Lebensende nahe <",
   "en": "end of life near <",
   "nl": "einde ondersteuning nabij <"
  },
  "gagne le PATH": {
+  "de": "gewinnt im PATH",
   "en": "wins the PATH",
   "nl": "wint in het PATH"
  },
  "identique": {
+  "de": "identisch",
   "en": "identical",
   "nl": "identiek"
  },
  "inclure le bruit ({a} ignoré(s))": {
+  "de": "Rauschen einschließen ({a} ignoriert)",
   "en": "include noise ({a} ignored)",
   "nl": "ruis meenemen ({a} genegeerd)"
  },
  "inexistant": {
+  "de": "existiert nicht",
   "en": "does not exist",
   "nl": "bestaat niet"
  },
  "info": {
+  "de": "Info",
   "en": "info",
   "nl": "info"
  },
  "informations": {
+  "de": "Information",
   "en": "information",
   "nl": "informatie"
  },
  "manquante": {
+  "de": "fehlend",
   "en": "missing",
   "nl": "ontbrekend"
  },
  "manquantes": {
+  "de": "fehlend",
   "en": "missing",
   "nl": "ontbrekend"
  },
  "masquée": {
+  "de": "verdeckt",
   "en": "shadowed",
   "nl": "gemaskeerd"
  },
  "masquées": {
+  "de": "verdeckt",
   "en": "shadowed",
   "nl": "gemaskeerd"
  },
  "mode dégradé (sans admin)": {
+  "de": "eingeschränkter Modus (kein Admin)",
   "en": "degraded mode (no admin)",
   "nl": "beperkte modus (zonder beheerder)"
  },
  "modifié": {
+  "de": "geändert",
   "en": "changed",
   "nl": "gewijzigd"
  },
  "modifiés {a}": {
+  "de": "geändert {a}",
   "en": "changed {a}",
   "nl": "gewijzigd {a}"
  },
  "non analysée": {
+  "de": "nicht analysiert",
   "en": "not analysed",
   "nl": "niet geanalyseerd"
  },
  "ok": {
+  "de": "ok",
   "en": "ok",
   "nl": "ok"
  },
  "ou l'écran Focus.": {
+  "de": "oder den Fokus-Bildschirm.",
   "en": "or the Focus screen.",
   "nl": "of het scherm Focus."
  },
  "présent {a}": {
+  "de": "vorhanden {a}",
   "en": "present {a}",
   "nl": "aanwezig {a}"
  },
  "sur chaque poste (à la main, par GPO ou en tâche planifiée), puis importez le dossier.": {
+  "de": "auf jedem Rechner aus (von Hand, per GPO oder als geplante Aufgabe) und importieren Sie dann den Ordner.",
   "en": "on each computer (by hand, through GPO or as a scheduled task), then import the folder.",
   "nl": "uit op elke computer (met de hand, via GPO of als geplande taak) en importeer daarna de map."
  },
  "système": {
+  "de": "System",
   "en": "system",
   "nl": "systeem"
  },
  "toutes": {
+  "de": "alle",
   "en": "all",
   "nl": "alle"
  },
  "{a} avertissement(s) de collecte": {
+  "de": "{a} Erfassungswarnung(en)",
   "en": "{a} collection warning(s)",
   "nl": "{a} verzamelwaarschuwing(en)"
  },
  "{a} emplacements": {
+  "de": "{a} Orte",
   "en": "{a} locations",
   "nl": "{a} locaties"
  },
  "{a} ligne(s)": {
+  "de": "{a} Zeile(n)",
   "en": "{a} row(s)",
   "nl": "{a} regel(s)"
  },
  "{a} {b} (build {c}) · {d}{e}{f} · relevé du {g}": {
+  "de": "{a} {b} (Build {c}) · {d}{e}{f} · Aufnahme von {g}",
   "en": "{a} {b} (build {c}) · {d}{e}{f} · snapshot of {g}",
   "nl": "{a} {b} (build {c}) · {d}{e}{f} · inventaris van {g}"
  },
  "{a} élément(s)": {
+  "de": "{a} Element(e)",
   "en": "{a} item(s)",
   "nl": "{a} element(en)"
  },
  "Écart": {
+  "de": "Unterschied",
   "en": "Difference",
   "nl": "Verschil"
  },
  "Éditeur": {
+  "de": "Herausgeber",
   "en": "Publisher",
   "nl": "Uitgever"
  },
  "Élément": {
+  "de": "Element",
   "en": "Item",
   "nl": "Element"
  },
  "à vérifier": {
+  "de": "zu prüfen",
   "en": "to check",
   "nl": "te controleren"
  },
  "… {a} autre(s)": {
+  "de": "… {a} weitere",
   "en": "… {a} more",
   "nl": "… {a} andere"
  },
  "◎ Focus exe": {
+  "de": "◎ Fokus Programm",
   "en": "◎ Focus exe",
   "nl": "◎ Focus exe"
  },
  "◎ Focus exe…": {
+  "de": "◎ Fokus Programm…",
   "en": "◎ Focus exe…",
   "nl": "◎ Focus exe…"
  }

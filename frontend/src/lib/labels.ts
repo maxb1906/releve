@@ -27,7 +27,7 @@ export function fmtDate(s: any): string {
   if (!s) return ''
   const d = new Date(s)
   if (isNaN(d.getTime())) return String(s)
-  return d.toLocaleString({ fr: 'fr-FR', nl: 'nl-BE', en: 'en-GB' }[lang()], { dateStyle: 'short', timeStyle: 'short' })
+  return d.toLocaleString({ fr: 'fr-FR', nl: 'nl-BE', en: 'en-GB', de: 'de-BE' }[lang()], { dateStyle: 'short', timeStyle: 'short' })
 }
 
 export function errMsg(e: unknown): string {

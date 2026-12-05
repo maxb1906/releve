@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t, lang, setLang, type Lang } from './lib/i18n.svelte'
-  const langs: Lang[] = ['fr', 'nl', 'en']
+  const langs: Lang[] = ['fr', 'nl', 'en', 'de']
   import { onMount } from 'svelte'
   import { api, isWails } from './lib/api'
   import { app, refresh, toast, type View } from './lib/state.svelte'
